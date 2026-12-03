@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T22:27+00:00",
- "today": "2026-12-01",
+ "generated_at": "2026-12-03T03:37+00:00",
+ "today": "2026-12-03",
  "demo": false,
  "first_run": false,
  "profile": {
@@ -93,163 +93,17 @@
  },
  "jobs": [
   {
-   "id": "a608e1274008",
-   "title": "EDA Platform Engineer",
-   "company": "Itility B.V.",
-   "location": "Eindhoven, Noord-Brabant, Netherlands",
-   "region": "europe",
-   "remote": false,
-   "role": "devops",
-   "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/eda-platform-engineer-eindhoven-269412",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-01",
-   "score": 87,
-   "matched": [
-    "aws",
-    "linux"
-   ],
-   "partial": [
-    "azure"
-   ],
-   "missing": [],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [
-    "Dutch"
-   ],
-   "first_seen": "2026-12-01",
-   "is_new": true
-  },
-  {
-   "id": "2aa942a3556f",
-   "title": "Customer Support, GPU Infrastructure",
-   "company": "Lyceum",
-   "location": "Zürich",
-   "region": "europe",
-   "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.ch/jobs/companies/lyceum/customer-support-gpu-infrastructure-zurich-187256",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-01",
-   "score": 84,
-   "matched": [
-    "bash",
-    "linux",
-    "networking"
-   ],
-   "partial": [
-    "kubernetes",
-    "python"
-   ],
-   "missing": [],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-01",
-   "is_new": true
-  },
-  {
-   "id": "1dfd999ca49f",
-   "title": "Site Reliability Engineer in Network Infrastructure",
-   "company": "Nebius",
-   "location": "Amsterdam",
-   "region": "europe",
-   "remote": false,
-   "role": "devops",
-   "url": "https://www.arbeitnow.nl/jobs/companies/nebius/site-reliability-engineer-in-network-infrastructure-amsterdam-206191",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-01",
-   "score": 83,
-   "matched": [
-    "linux",
-    "ha_clustering",
-    "haproxy",
-    "networking"
-   ],
-   "partial": [
-    "cicd",
-    "python",
-    "incident"
-   ],
-   "missing": [],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-01",
-   "is_new": true
-  },
-  {
-   "id": "b5cdcb4b804e",
-   "title": "AI Infrastructure & Platform Operations Engineer",
-   "company": "Jobgether",
-   "location": "Switzerland",
-   "region": "europe",
-   "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/ai-infrastructure-platform-operations-engineer-switzerland-27761",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-01",
-   "score": 74,
-   "matched": [
-    "linux",
-    "prometheus",
-    "grafana",
-    "networking"
-   ],
-   "partial": [
-    "kubernetes",
-    "incident"
-   ],
-   "missing": [
-    "elk"
-   ],
-   "years": 3,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-01",
-   "is_new": true
-  },
-  {
-   "id": "18e07b055450",
-   "title": "Software Engineer - Battery Controller & Infrastructure",
-   "company": "iwell",
-   "location": "Utrecht, Utrecht, Netherlands",
-   "region": "europe",
-   "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.nl/jobs/companies/iwell/software-engineer-battery-controller-infrastructure-utrecht-62411",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-01",
-   "score": 73,
-   "matched": [
-    "linux",
-    "networking"
-   ],
-   "partial": [
-    "azure",
-    "docker",
-    "ansible",
-    "incident"
-   ],
-   "missing": [],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-01",
-   "is_new": true
-  },
-  {
-   "id": "0a16bbf31bfa",
-   "title": "System Engineer (Compute Node)",
-   "company": "Nebius",
-   "location": "Amsterdam",
+   "id": "a8135a07d389",
+   "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+   "company": "Canonical_Managed_Posts",
+   "location": "Zurich",
    "region": "europe",
    "remote": false,
    "role": "sysadmin",
-   "url": "https://www.arbeitnow.nl/jobs/companies/nebius/system-engineer-compute-node-amsterdam-260465",
+   "url": "https://www.arbeitnow.ch/jobs/companies/canonical-managed-posts/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-zurich-283589",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-01",
-   "score": 70,
+   "posted_at": "2026-11-29",
+   "score": 80,
    "matched": [
     "linux",
     "virtualization",
@@ -257,7 +111,39 @@
    ],
    "partial": [
     "docker",
-    "kubernetes"
+    "kubernetes",
+    "python"
+   ],
+   "missing": [],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-03",
+   "is_new": true
+  },
+  {
+   "id": "032dee455f46",
+   "title": "DevOps Engineer",
+   "company": "Namespace",
+   "location": "Switzerland",
+   "region": "europe",
+   "remote": false,
+   "role": "devops",
+   "url": "https://www.arbeitnow.ch/jobs/companies/namespace/devops-engineer-zurich-211449",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-02",
+   "score": 67,
+   "matched": [
+    "linux",
+    "virtualization",
+    "networking"
+   ],
+   "partial": [
+    "kubernetes",
+    "terraform",
+    "cicd",
+    "python",
+    "incident"
    ],
    "missing": [
     "golang"
@@ -265,194 +151,294 @@
    "years": null,
    "visa": "unknown",
    "langs_nice": [],
-   "first_seen": "2026-12-01",
+   "first_seen": "2026-12-03",
    "is_new": true
   },
   {
-   "id": "1201a834b3f2",
-   "title": "DevOps Engineer",
-   "company": "G2i Inc.",
-   "location": "Remote Worldwide",
-   "region": "remote",
-   "remote": true,
-   "role": "devops",
-   "url": "https://himalayas.app/companies/g2i-inc/jobs/devops-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted_at": "2026-12-01",
-   "score": 60,
-   "matched": [],
-   "partial": [
-    "cicd",
-    "github_actions",
-    "git"
-   ],
-   "missing": [],
-   "years": 3,
-   "visa": null,
-   "langs_nice": [],
-   "first_seen": "2026-12-01",
-   "is_new": true
-  },
-  {
-   "id": "7e7a6126fe0d",
-   "title": "Site Reliability Engineer - Data Platform",
-   "company": "Imc",
-   "location": "Amsterdam",
+   "id": "780ac34f4722",
+   "title": "Platform Engineer - Backup & Recovery",
+   "company": "Schubergphilis",
+   "location": "Rotterdam; Schiphol-Rijk",
    "region": "europe",
    "remote": false,
    "role": "devops",
-   "url": "https://www.arbeitnow.nl/jobs/companies/imc/site-reliability-engineer-data-platform-amsterdam-465372",
+   "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/platform-engineer-backup-recovery-rotterdam-schiphol-rijk-69790",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-01",
-   "score": 53,
+   "posted_at": "2026-12-02",
+   "score": 66,
    "matched": [
+    "aws",
     "bash",
     "linux",
-    "prometheus",
-    "grafana"
-   ],
-   "partial": [
-    "kubernetes",
-    "ansible",
-    "python"
-   ],
-   "missing": [
-    "helm",
-    "puppet",
-    "argocd",
-    "kafka"
-   ],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-01",
-   "is_new": true
-  },
-  {
-   "id": "393cb255fa0b",
-   "title": "DevSecOps Engineer",
-   "company": "Bjak",
-   "location": "United Kingdom",
-   "region": "europe",
-   "remote": false,
-   "role": "devops",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/bjak/devsecops-engineer-london-451068",
-   "source": "Arbeitnow UK",
-   "posted_at": "2026-12-01",
-   "score": 49,
-   "matched": [
-    "aws",
-    "bash"
-   ],
-   "partial": [
-    "docker",
-    "kubernetes",
-    "cicd",
-    "jenkins",
-    "github_actions",
-    "git",
-    "python",
-    "devsecops"
-   ],
-   "missing": [
-    "gcp",
-    "gitlab_ci",
-    "golang",
-    "vault"
-   ],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-01",
-   "is_new": true
-  },
-  {
-   "id": "785b30a18482",
-   "title": "Platform Engineer",
-   "company": "Rewire",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "region": "europe",
-   "remote": false,
-   "role": "devops",
-   "url": "https://www.arbeitnow.nl/jobs/companies/rewire/platform-engineer-amsterdam-17039",
-   "source": "Arbeitnow",
-   "posted_at": "2026-11-30",
-   "score": 42,
-   "matched": [
-    "aws",
+    "vmware",
     "backup_dr"
    ],
    "partial": [
     "azure",
+    "openstack",
+    "kubernetes",
     "terraform",
-    "cicd"
+    "ansible",
+    "python",
+    "storage"
    ],
    "missing": [
-    "gcp",
     "powershell",
-    "active_directory",
-    "m365"
+    "oracle_db"
    ],
-   "years": 1,
+   "years": null,
    "visa": "unknown",
    "langs_nice": [],
-   "first_seen": "2026-12-01",
+   "first_seen": "2026-12-03",
    "is_new": true
   },
   {
-   "id": "62b83eca2ba5",
-   "title": "Data Platform Engineer (Mid-Level)",
-   "company": "SumUp",
-   "location": "Berlin, Germany",
+   "id": "d1e429ace4b1",
+   "title": "Junior Engineer (Typescript / Python / DevOps / AI / Data)",
+   "company": "Almedia",
+   "location": "Berlin",
    "region": "europe",
    "remote": false,
    "role": "devops",
-   "url": "https://www.arbeitnow.com/jobs/companies/sumup/data-platform-engineer-mid-level-berlin-107330",
+   "url": "https://www.arbeitnow.com/jobs/companies/almedia/junior-engineer-typescript-python-devops-ai-data-berlin-65405",
    "source": "Arbeitnow",
-   "posted_at": "2026-11-30",
-   "score": 36,
+   "posted_at": "2026-12-02",
+   "score": 60,
    "matched": [],
+   "partial": [
+    "kubernetes",
+    "cicd",
+    "github_actions",
+    "git",
+    "python"
+   ],
+   "missing": [],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-03",
+   "is_new": true
+  },
+  {
+   "id": "0bdb4d44e54d",
+   "title": "Windows DevOps Engineer",
+   "company": "Schubergphilis",
+   "location": "Rotterdam",
+   "region": "europe",
+   "remote": false,
+   "role": "devops",
+   "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/windows-devops-engineer-rotterdam-392694",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-02",
+   "score": 56,
+   "matched": [
+    "bash",
+    "linux",
+    "windows_server",
+    "vmware",
+    "ha_clustering",
+    "networking"
+   ],
+   "partial": [
+    "azure",
+    "ansible",
+    "cicd",
+    "git"
+   ],
+   "missing": [
+    "puppet",
+    "powershell",
+    "active_directory",
+    "hyperv",
+    "sql_server"
+   ],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-03",
+   "is_new": true
+  },
+  {
+   "id": "d0ee15f5221d",
+   "title": "Platform Engineer",
+   "company": "Perk",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "role": "devops",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/perk/platform-engineer-london-494673",
+   "source": "Arbeitnow UK",
+   "posted_at": "2026-12-02",
+   "score": 51,
+   "matched": [
+    "aws",
+    "linux",
+    "networking"
+   ],
+   "partial": [
+    "docker",
+    "terraform",
+    "cicd",
+    "github_actions",
+    "git",
+    "python",
+    "incident"
+   ],
+   "missing": [
+    "serverless",
+    "pulumi",
+    "golang",
+    "datadog"
+   ],
+   "years": null,
+   "visa": "yes",
+   "langs_nice": [],
+   "first_seen": "2026-12-03",
+   "is_new": true
+  },
+  {
+   "id": "55fda0eea4e5",
+   "title": "Cloud Engineer - AWS",
+   "company": "Schubergphilis",
+   "location": "Rotterdam; Schiphol-Rijk",
+   "region": "europe",
+   "remote": false,
+   "role": "cloud",
+   "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/cloud-engineer-aws-rotterdam-schiphol-rijk-49132",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-02",
+   "score": 51,
+   "matched": [
+    "aws",
+    "bash",
+    "linux"
+   ],
+   "partial": [
+    "docker",
+    "kubernetes",
+    "cicd",
+    "git",
+    "python",
+    "incident"
+   ],
+   "missing": [
+    "cloudformation",
+    "powershell",
+    "datadog",
+    "splunk"
+   ],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-03",
+   "is_new": true
+  },
+  {
+   "id": "4348af15fb15",
+   "title": "Platform Engineer",
+   "company": "Winton",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "role": "devops",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/winton/platform-engineer-london-75553",
+   "source": "Arbeitnow UK",
+   "posted_at": "2026-12-02",
+   "score": 48,
+   "matched": [
+    "aws"
+   ],
    "partial": [
     "docker",
     "kubernetes",
     "terraform",
     "cicd",
+    "jenkins",
+    "github_actions",
     "git",
-    "python"
+    "incident"
    ],
    "missing": [
-    "gcp",
-    "helm",
-    "golang",
+    "argocd",
+    "active_directory",
     "kafka"
    ],
-   "years": 4,
+   "years": null,
    "visa": "unknown",
    "langs_nice": [],
-   "first_seen": "2026-12-01",
+   "first_seen": "2026-12-03",
    "is_new": true
   },
   {
-   "id": "8281110d0f5b",
-   "title": "Platform Engineer - Document Specialist",
-   "company": "Mercor",
-   "location": "Remote Worldwide",
-   "region": "remote",
-   "remote": true,
+   "id": "82c82821f2bd",
+   "title": "Systems Engineer",
+   "company": "Refractal",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "role": "sysadmin",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/refractal/systems-engineer-london-465774",
+   "source": "Arbeitnow UK",
+   "posted_at": "2026-12-03",
+   "score": 40,
+   "matched": [],
+   "partial": [
+    "cicd",
+    "python"
+   ],
+   "missing": [
+    "postgresql"
+   ],
+   "years": null,
+   "visa": "yes",
+   "langs_nice": [],
+   "first_seen": "2026-12-03",
+   "is_new": true
+  },
+  {
+   "id": "aa26266c1571",
+   "title": "Platform Engineer",
+   "company": "Refractal",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
    "role": "devops",
-   "url": "https://himalayas.app/companies/mercor/jobs/platform-engineer-document-specialist-693477372?utm_source=api",
-   "source": "Himalayas",
-   "posted_at": "2026-12-01",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/refractal/platform-engineer-london-413400",
+   "source": "Arbeitnow UK",
+   "posted_at": "2026-12-03",
    "score": null,
    "matched": [],
    "partial": [
-    "storage"
+    "python"
    ],
    "missing": [],
-   "years": 2,
-   "visa": null,
+   "years": null,
+   "visa": "yes",
    "langs_nice": [],
-   "first_seen": "2026-12-01",
+   "first_seen": "2026-12-03",
+   "is_new": true
+  },
+  {
+   "id": "78e8fe30b919",
+   "title": "Software Engineer - Cloud",
+   "company": "Priva",
+   "location": "De Lier, Zuid-Holland, Netherlands",
+   "region": "europe",
+   "remote": false,
+   "role": "cloud",
+   "url": "https://www.arbeitnow.nl/jobs/companies/priva/software-engineer-cloud-de-lier-251585",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-02",
+   "score": null,
+   "matched": [],
+   "partial": [
+    "azure"
+   ],
+   "missing": [],
+   "years": 3,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-03",
    "is_new": true
   },
   {
@@ -513,6 +499,34 @@
    "is_new": false
   },
   {
+   "id": "2aa942a3556f",
+   "title": "Customer Support, GPU Infrastructure",
+   "company": "Lyceum",
+   "location": "Zürich",
+   "region": "europe",
+   "remote": false,
+   "role": "infra",
+   "url": "https://www.arbeitnow.ch/jobs/companies/lyceum/customer-support-gpu-infrastructure-zurich-187256",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-01",
+   "score": 84,
+   "matched": [
+    "bash",
+    "linux",
+    "networking"
+   ],
+   "partial": [
+    "kubernetes",
+    "python"
+   ],
+   "missing": [],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-01",
+   "is_new": false
+  },
+  {
    "id": "cddd72d538da",
    "title": "Linux Kernel Engineer",
    "company": "Canonical",
@@ -570,60 +584,6 @@
    "is_new": false
   },
   {
-   "id": "f5d9e0a74cd2",
-   "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
-   "company": "Canonical_Managed_Posts",
-   "location": "Paris",
-   "region": "europe",
-   "remote": false,
-   "role": "sysadmin",
-   "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-paris-220430",
-   "source": "Arbeitnow",
-   "posted_at": "2026-11-29",
-   "score": 80,
-   "matched": [
-    "linux",
-    "virtualization",
-    "networking"
-   ],
-   "partial": [
-    "docker",
-    "kubernetes",
-    "python"
-   ],
-   "missing": [],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "id": "e07ea82323fa",
-   "title": "Infrastructure Ops Engineer",
-   "company": "Fly",
-   "location": "Remote Worldwide",
-   "region": "remote",
-   "remote": true,
-   "role": "infra",
-   "url": "https://himalayas.app/companies/fly/jobs/infrastructure-ops-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted_at": "2026-11-19",
-   "score": 80,
-   "matched": [
-    "linux"
-   ],
-   "partial": [
-    "git"
-   ],
-   "missing": [],
-   "years": null,
-   "visa": null,
-   "langs_nice": [],
-   "first_seen": "2026-11-10",
-   "is_new": false
-  },
-  {
    "id": "cddd8db1c981",
    "title": "Ubuntu Linux Kernel Engineer - Silicon Enablement",
    "company": "Canonical",
@@ -678,6 +638,37 @@
    "is_new": false
   },
   {
+   "id": "b5cdcb4b804e",
+   "title": "AI Infrastructure & Platform Operations Engineer",
+   "company": "Jobgether",
+   "location": "Switzerland",
+   "region": "europe",
+   "remote": false,
+   "role": "infra",
+   "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/ai-infrastructure-platform-operations-engineer-switzerland-27761",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-01",
+   "score": 74,
+   "matched": [
+    "linux",
+    "prometheus",
+    "grafana",
+    "networking"
+   ],
+   "partial": [
+    "kubernetes",
+    "incident"
+   ],
+   "missing": [
+    "elk"
+   ],
+   "years": 3,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-01",
+   "is_new": false
+  },
+  {
    "id": "10966869aa49",
    "title": "Infrastructure Platform Engineer (Linux & Virtualization) – Remote (EMEA) (f/m/d",
    "company": "SecurityBridge",
@@ -726,32 +717,6 @@
    "is_new": false
   },
   {
-   "id": "b5867b5e636e",
-   "title": "Research Scientist / Engineer – Reinforcement Learning Infrastructure",
-   "company": "Lumaai",
-   "location": "London, UK",
-   "region": "europe",
-   "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/lumaai/research-scientist-engineer-reinforcement-learning-infrastructure-london-150364",
-   "source": "Arbeitnow",
-   "posted_at": "2026-11-30",
-   "score": 73,
-   "matched": [
-    "networking"
-   ],
-   "partial": [
-    "docker",
-    "kubernetes"
-   ],
-   "missing": [],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
    "id": "df7fde2e9649",
    "title": "DevOps Engineer",
    "company": "Colonist",
@@ -793,17 +758,17 @@
    "role": "devops",
    "url": "https://www.arbeitnow.ch/jobs/companies/atfinity/technical-support-devops-engineer-zurich-381466",
    "source": "Arbeitnow",
-   "posted_at": "2026-11-30",
+   "posted_at": "2026-12-02",
    "score": 71,
    "matched": [
     "aws",
-    "bash",
     "linux",
     "prometheus",
     "grafana",
     "nginx",
     "redis",
     "networking",
+    "firewalls",
     "backup_dr"
    ],
    "partial": [
@@ -970,38 +935,6 @@
    ],
    "years": null,
    "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-11-10",
-   "is_new": false
-  },
-  {
-   "id": "ee4fadd71179",
-   "title": "DevOps",
-   "company": "Hivex",
-   "location": "Remote Worldwide",
-   "region": "remote",
-   "remote": true,
-   "role": "devops",
-   "url": "https://himalayas.app/companies/hivex/jobs/devops-148033620?utm_source=api",
-   "source": "Himalayas",
-   "posted_at": "2026-11-01",
-   "score": 68,
-   "matched": [
-    "aws",
-    "prometheus",
-    "grafana"
-   ],
-   "partial": [
-    "docker",
-    "kubernetes",
-    "terraform",
-    "cicd"
-   ],
-   "missing": [
-    "elk"
-   ],
-   "years": 4,
-   "visa": null,
    "langs_nice": [],
    "first_seen": "2026-11-10",
    "is_new": false
@@ -1196,36 +1129,32 @@
    "is_new": false
   },
   {
-   "id": "e3a914c6095c",
-   "title": "AI Platform Engineer",
-   "company": "ITQ",
-   "location": "Beverwijk, Noord-Holland, Netherlands",
-   "region": "europe",
-   "remote": false,
-   "role": "devops",
-   "url": "https://www.arbeitnow.nl/jobs/companies/itq/ai-platform-engineer-beverwijk-120342",
-   "source": "Arbeitnow",
-   "posted_at": "2026-11-30",
+   "id": "9d4cbc330ed9",
+   "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
+   "company": "Canonical",
+   "location": "Home based - Worldwide",
+   "region": "remote",
+   "remote": true,
+   "role": "sysadmin",
+   "url": "https://job-boards.greenhouse.io/canonical/jobs/8379825",
+   "source": "Canonical",
+   "posted_at": "2026-11-16",
    "score": 64,
    "matched": [
-    "linux",
-    "suse",
-    "vmware",
-    "networking"
+    "bash",
+    "linux"
    ],
    "partial": [
     "kubernetes",
-    "terraform",
-    "ansible"
+    "python"
    ],
    "missing": [
-    "openshift",
-    "argocd"
+    "golang"
    ],
    "years": null,
-   "visa": "unknown",
+   "visa": null,
    "langs_nice": [],
-   "first_seen": "2026-11-30",
+   "first_seen": "2026-11-17",
    "is_new": false
   },
   {
@@ -1259,35 +1188,6 @@
    "visa": null,
    "langs_nice": [],
    "first_seen": "2026-11-10",
-   "is_new": false
-  },
-  {
-   "id": "9d4cbc330ed9",
-   "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
-   "company": "Canonical",
-   "location": "Home based - Worldwide",
-   "region": "remote",
-   "remote": true,
-   "role": "sysadmin",
-   "url": "https://job-boards.greenhouse.io/canonical/jobs/8379825",
-   "source": "Canonical",
-   "posted_at": "2026-11-16",
-   "score": 64,
-   "matched": [
-    "bash",
-    "linux"
-   ],
-   "partial": [
-    "kubernetes",
-    "python"
-   ],
-   "missing": [
-    "golang"
-   ],
-   "years": null,
-   "visa": null,
-   "langs_nice": [],
-   "first_seen": "2026-11-17",
    "is_new": false
   },
   {
@@ -1426,6 +1326,31 @@
    "is_new": false
   },
   {
+   "id": "1201a834b3f2",
+   "title": "DevOps Engineer",
+   "company": "G2i Inc.",
+   "location": "Remote Worldwide",
+   "region": "remote",
+   "remote": true,
+   "role": "devops",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/devops-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted_at": "2026-12-01",
+   "score": 60,
+   "matched": [],
+   "partial": [
+    "cicd",
+    "github_actions",
+    "git"
+   ],
+   "missing": [],
+   "years": 3,
+   "visa": null,
+   "langs_nice": [],
+   "first_seen": "2026-12-01",
+   "is_new": false
+  },
+  {
    "id": "2fd59a7f95fa",
    "title": "Salesforce DevOps Engineer",
    "company": "99brightminds",
@@ -1492,6 +1417,57 @@
    "visa": "yes",
    "langs_nice": [],
    "first_seen": "2026-11-12",
+   "is_new": false
+  },
+  {
+   "id": "64cae4993fa2",
+   "title": "Site Reliability Engineer (SRE)",
+   "company": "OnHires",
+   "location": "Remote Worldwide",
+   "region": "remote",
+   "remote": true,
+   "role": "devops",
+   "url": "https://himalayas.app/companies/onhires/jobs/site-reliability-engineer-sre?utm_source=api",
+   "source": "Himalayas",
+   "posted_at": "2026-12-02",
+   "score": 58,
+   "matched": [
+    "aws",
+    "bash",
+    "linux",
+    "prometheus",
+    "grafana",
+    "haproxy",
+    "mongodb",
+    "redis",
+    "networking"
+   ],
+   "partial": [
+    "docker",
+    "kubernetes",
+    "terraform",
+    "ansible",
+    "cicd",
+    "jenkins",
+    "github_actions",
+    "git",
+    "python",
+    "incident",
+    "mysql"
+   ],
+   "missing": [
+    "helm",
+    "gitlab_ci",
+    "argocd",
+    "elk",
+    "postgresql",
+    "kafka",
+    "rabbitmq"
+   ],
+   "years": null,
+   "visa": null,
+   "langs_nice": [],
+   "first_seen": "2026-11-10",
    "is_new": false
   },
   {
@@ -1720,6 +1696,40 @@
    "is_new": false
   },
   {
+   "id": "9aebfe7b5fa8",
+   "title": "Platform Engineer II - Observability",
+   "company": "Mollie",
+   "location": "Lisbon",
+   "region": "europe",
+   "remote": true,
+   "role": "devops",
+   "url": "https://jobs.ashbyhq.com/mollie/4ec43d2c-aa63-47e0-92f4-17d07cb60f9d",
+   "source": "Mollie",
+   "posted_at": "2026-12-01",
+   "score": 54,
+   "matched": [
+    "linux",
+    "prometheus",
+    "grafana"
+   ],
+   "partial": [
+    "docker",
+    "kubernetes",
+    "terraform",
+    "python"
+   ],
+   "missing": [
+    "helm",
+    "golang",
+    "datadog"
+   ],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-11-27",
+   "is_new": false
+  },
+  {
    "id": "d0ca7c49890a",
    "title": "Site Reliability Engineer",
    "company": "Canonical",
@@ -1789,37 +1799,38 @@
    "is_new": false
   },
   {
-   "id": "9aebfe7b5fa8",
-   "title": "Platform Engineer II - Observability",
-   "company": "Mollie",
-   "location": "Lisbon",
+   "id": "7e7a6126fe0d",
+   "title": "Site Reliability Engineer - Data Platform",
+   "company": "Imc",
+   "location": "Amsterdam",
    "region": "europe",
-   "remote": true,
+   "remote": false,
    "role": "devops",
-   "url": "https://jobs.ashbyhq.com/mollie/4ec43d2c-aa63-47e0-92f4-17d07cb60f9d",
-   "source": "Mollie",
+   "url": "https://www.arbeitnow.nl/jobs/companies/imc/site-reliability-engineer-data-platform-amsterdam-465372",
+   "source": "Arbeitnow",
    "posted_at": "2026-12-01",
-   "score": 54,
+   "score": 53,
    "matched": [
+    "bash",
     "linux",
     "prometheus",
     "grafana"
    ],
    "partial": [
-    "docker",
     "kubernetes",
-    "terraform",
+    "ansible",
     "python"
    ],
    "missing": [
     "helm",
-    "golang",
-    "datadog"
+    "puppet",
+    "argocd",
+    "kafka"
    ],
    "years": null,
    "visa": "unknown",
    "langs_nice": [],
-   "first_seen": "2026-11-27",
+   "first_seen": "2026-12-01",
    "is_new": false
   },
   {
@@ -1916,6 +1927,44 @@
    "visa": null,
    "langs_nice": [],
    "first_seen": "2026-11-10",
+   "is_new": false
+  },
+  {
+   "id": "393cb255fa0b",
+   "title": "DevSecOps Engineer",
+   "company": "Bjak",
+   "location": "United Kingdom",
+   "region": "europe",
+   "remote": false,
+   "role": "devops",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/bjak/devsecops-engineer-london-451068",
+   "source": "Arbeitnow UK",
+   "posted_at": "2026-12-01",
+   "score": 49,
+   "matched": [
+    "aws",
+    "bash"
+   ],
+   "partial": [
+    "docker",
+    "kubernetes",
+    "cicd",
+    "jenkins",
+    "github_actions",
+    "git",
+    "python",
+    "devsecops"
+   ],
+   "missing": [
+    "gcp",
+    "gitlab_ci",
+    "golang",
+    "vault"
+   ],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-01",
    "is_new": false
   },
   {
@@ -2022,61 +2071,79 @@
    "is_new": false
   },
   {
-   "id": "0a2fe88158b0",
-   "title": "Devops Engineer (AWS)",
-   "company": "Devop.One",
-   "location": "Remote Worldwide",
-   "region": "remote",
-   "remote": true,
+   "id": "62b83eca2ba5",
+   "title": "Data Platform Engineer (Mid-Level)",
+   "company": "SumUp",
+   "location": "Berlin, Germany",
+   "region": "europe",
+   "remote": false,
    "role": "devops",
-   "url": "https://himalayas.app/companies/devop-one/jobs/devops-engineer-aws?utm_source=api",
-   "source": "Himalayas",
-   "posted_at": "2026-11-01",
-   "score": 25,
-   "matched": [
-    "aws"
+   "url": "https://www.arbeitnow.com/jobs/companies/sumup/data-platform-engineer-mid-level-berlin-107330",
+   "source": "Arbeitnow",
+   "posted_at": "2026-11-30",
+   "score": 36,
+   "matched": [],
+   "partial": [
+    "docker",
+    "kubernetes",
+    "terraform",
+    "cicd",
+    "git",
+    "python"
    ],
-   "partial": [],
    "missing": [
-    "serverless",
-    "cloudformation",
-    "elk"
+    "gcp",
+    "helm",
+    "golang",
+    "kafka"
    ],
-   "years": null,
-   "visa": null,
+   "years": 4,
+   "visa": "unknown",
    "langs_nice": [],
-   "first_seen": "2026-11-10",
+   "first_seen": "2026-12-01",
    "is_new": false
   }
  ],
  "gaps": {
   "missing": [
    [
-    "elk",
+    "golang",
     13
    ],
    [
-    "gcp",
+    "elk",
     12
    ],
    [
-    "golang",
-    12
+    "gcp",
+    11
    ],
    [
     "helm",
-    10
+    11
    ],
    [
     "argocd",
+    8
+   ],
+   [
+    "powershell",
     7
    ],
    [
     "active_directory",
+    7
+   ],
+   [
+    "postgresql",
     6
    ],
    [
-    "powershell",
+    "kafka",
+    6
+   ],
+   [
+    "gitlab_ci",
     5
    ],
    [
@@ -2084,11 +2151,7 @@
     5
    ],
    [
-    "kafka",
-    4
-   ],
-   [
-    "m365",
+    "datadog",
     4
    ],
    [
@@ -2096,16 +2159,8 @@
     4
    ],
    [
-    "gitlab_ci",
-    4
-   ],
-   [
-    "postgresql",
-    4
-   ],
-   [
     "puppet",
-    3
+    4
    ],
    [
     "serverless",
@@ -2114,61 +2169,62 @@
   ],
   "partial": [
    [
-    "kubernetes",
-    37
+    "python",
+    41
    ],
    [
-    "python",
-    34
+    "kubernetes",
+    39
+   ],
+   [
+    "cicd",
+    29
    ],
    [
     "docker",
     28
    ],
    [
-    "cicd",
-    24
+    "git",
+    25
    ],
    [
     "terraform",
-    21
-   ],
-   [
-    "git",
-    20
+    23
    ],
    [
     "azure",
     17
    ],
    [
-    "ansible",
-    12
+    "github_actions",
+    14
    ],
    [
     "incident",
-    10
+    13
    ],
    [
-    "github_actions",
-    10
+    "ansible",
+    13
    ]
   ]
  },
  "dropped": {
-  "title not a target role": 5801,
-  "senior/lead title": 270,
-  "posted more than 30 days ago": 148,
-  "location outside Egypt / Gulf / Europe": 26,
-  "ad is not written in English": 21,
-  "duplicate": 6,
-  "asks for 5+ years": 6,
-  "not enough infra keywords": 4,
-  "remote but limited to another country": 3,
-  "asks for 6+ years": 3,
-  "requires German": 2,
+  "title not a target role": 5835,
+  "senior/lead title": 252,
+  "posted more than 30 days ago": 152,
+  "location outside Egypt / Gulf / Europe": 32,
+  "ad is not written in English": 16,
+  "duplicate": 8,
+  "not enough infra keywords": 5,
+  "requires German": 3,
+  "asks for 5+ years": 3,
+  "remote but limited to another country": 2,
+  "no visa sponsorship": 2,
   "asks for 7+ years": 2,
   "requires French": 1,
+  "requires Greek": 1,
   "nationals only": 1
  },
  "sources": [
@@ -2192,7 +2248,7 @@
    "name": "Mollie",
    "kind": "company",
    "ok": true,
-   "fetched": 48,
+   "fetched": 49,
    "kept": 1,
    "ats": "ashby:mollie"
   },
@@ -2208,16 +2264,9 @@
    "name": "Thndr",
    "kind": "company",
    "ok": true,
-   "fetched": 19,
+   "fetched": 20,
    "kept": 0,
    "ats": "ashby:thndr"
-  },
-  {
-   "name": "remotive",
-   "kind": "board",
-   "ok": true,
-   "fetched": 32,
-   "kept": 0
   },
   {
    "name": "Swvl",
@@ -2226,6 +2275,13 @@
    "fetched": 0,
    "kept": 0,
    "ats": "workable:swvl"
+  },
+  {
+   "name": "remotive",
+   "kind": "board",
+   "ok": true,
+   "fetched": 32,
+   "kept": 0
   },
   {
    "name": "CEQUENS",
@@ -2251,14 +2307,6 @@
    "kept": 0
   },
   {
-   "name": "Brimore",
-   "kind": "company",
-   "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "ats": "smartrecruiters:brimore"
-  },
-  {
    "name": "Careem",
    "kind": "company",
    "ok": true,
@@ -2275,10 +2323,18 @@
    "ats": "greenhouse:tamara"
   },
   {
-   "name": "arbeitnow",
+   "name": "Brimore",
+   "kind": "company",
+   "ok": true,
+   "fetched": 0,
+   "kept": 0,
+   "ats": "smartrecruiters:brimore"
+  },
+  {
+   "name": "arbeitnow_uk",
    "kind": "board",
    "ok": true,
-   "fetched": 2400,
+   "fetched": 500,
    "kept": 0
   },
   {
@@ -2293,7 +2349,7 @@
    "name": "Foodics",
    "kind": "company",
    "ok": true,
-   "fetched": 32,
+   "fetched": 33,
    "kept": 0,
    "ats": "workable:foodics"
   },
@@ -2306,17 +2362,17 @@
    "ats": "workable:salla"
   },
   {
-   "name": "arbeitnow_uk",
+   "name": "arbeitnow",
    "kind": "board",
    "ok": true,
-   "fetched": 500,
+   "fetched": 2400,
    "kept": 0
   },
   {
    "name": "Adyen",
    "kind": "company",
    "ok": true,
-   "fetched": 239,
+   "fetched": 247,
    "kept": 0,
    "ats": "greenhouse:adyen"
   },
@@ -2324,7 +2380,7 @@
    "name": "Wolt",
    "kind": "company",
    "ok": true,
-   "fetched": 197,
+   "fetched": 200,
    "kept": 0,
    "ats": "greenhouse:wolt"
   },
@@ -2335,13 +2391,6 @@
    "fetched": 354,
    "kept": 0,
    "ats": "greenhouse:hellofresh"
-  },
-  {
-   "name": "himalayas",
-   "kind": "board",
-   "ok": true,
-   "fetched": 114,
-   "kept": 0
   },
   {
    "name": "Bolt",
@@ -2355,7 +2404,7 @@
    "name": "Spotify",
    "kind": "company",
    "ok": true,
-   "fetched": 104,
+   "fetched": 103,
    "kept": 0,
    "ats": "lever:spotify"
   },
@@ -2379,7 +2428,7 @@
    "name": "Celonis",
    "kind": "company",
    "ok": true,
-   "fetched": 256,
+   "fetched": 254,
    "kept": 0,
    "ats": "greenhouse:celonis"
   },
@@ -2403,7 +2452,7 @@
    "name": "Delivery Hero",
    "kind": "company",
    "ok": true,
-   "fetched": 2,
+   "fetched": 3,
    "kept": 0,
    "ats": "smartrecruiters:DeliveryHero"
   },
@@ -2419,15 +2468,22 @@
    "name": "Grafana Labs",
    "kind": "company",
    "ok": true,
-   "fetched": 133,
+   "fetched": 144,
    "kept": 0,
    "ats": "greenhouse:grafanalabs"
+  },
+  {
+   "name": "himalayas",
+   "kind": "board",
+   "ok": true,
+   "fetched": 111,
+   "kept": 0
   },
   {
    "name": "GitLab",
    "kind": "company",
    "ok": true,
-   "fetched": 243,
+   "fetched": 242,
    "kept": 0,
    "ats": "greenhouse:gitlab"
   },
@@ -2435,7 +2491,7 @@
    "name": "Elastic",
    "kind": "company",
    "ok": true,
-   "fetched": 364,
+   "fetched": 366,
    "kept": 0,
    "ats": "greenhouse:elastic"
   },
@@ -2445,14 +2501,6 @@
    "ok": true,
    "fetched": 157,
    "kept": 0
-  },
-  {
-   "name": "Property Finder",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['propertyfinder'])"
   },
   {
    "name": "Kitopi",
@@ -2479,14 +2527,6 @@
    "error": "not found (no public job board found for slugs ['anghami'])"
   },
   {
-   "name": "Trade Republic",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['traderepublic'])"
-  },
-  {
    "name": "Bayzat",
    "kind": "company",
    "ok": false,
@@ -2495,20 +2535,28 @@
    "error": "not found (no public job board found for slugs ['bayzat'])"
   },
   {
+   "name": "Property Finder",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['propertyfinder'])"
+  },
+  {
+   "name": "Trade Republic",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['traderepublic'])"
+  },
+  {
    "name": "Deriv",
    "kind": "company",
    "ok": false,
    "fetched": 0,
    "kept": 0,
    "error": "not found (no public job board found for slugs ['deriv'])"
-  },
-  {
-   "name": "Klarna",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['klarna'])"
   },
   {
    "name": "Noon",
@@ -2533,6 +2581,14 @@
    "fetched": 0,
    "kept": 0,
    "error": "not found (no public job board found for slugs ['deel'])"
+  },
+  {
+   "name": "Klarna",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['klarna'])"
   }
  ],
  "career_links": [

@@ -251,8 +251,13 @@ def skill_name(key):
 # ---------------------------------------------------------------- main entry point
 
 
-def analyze(raw, profile):
-    """Return (job_dict, None) if kept, else (None, reason)."""
+def analyze(raw, profile, today=None):
+    """Return (job_dict, None) if kept, else (None, reason).
+
+    `today` defaults to the current date; tests pass a fixed date so the
+    sample jobs never age out.
+    """
+    today = today or datetime.date.today()
     filters = profile.get("filters", {})
     title = (raw.get("title") or "").strip()
     text = html_to_text(raw.get("description") or "")
@@ -268,7 +273,7 @@ def analyze(raw, profile):
     posted = raw.get("posted_at")
     if max_age and posted:
         try:
-            age = (datetime.date.today() - datetime.date.fromisoformat(str(posted)[:10])).days
+            age = (today - datetime.date.fromisoformat(str(posted)[:10])).days
         except ValueError:
             age = 0
         if age > max_age:

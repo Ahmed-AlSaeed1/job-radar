@@ -1,3 +1,4 @@
+import datetime
 import json
 import pathlib
 
@@ -7,6 +8,9 @@ from radar.analyze import analyze, classify_region, visa_signal, language_check,
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PROFILE = yaml.safe_load((ROOT / "config" / "profile.yml").read_text())
+# The sample jobs were posted 2026-11-05..09; judge them from a fixed day so the
+# 30-day age filter does not drop them as the calendar moves on.
+TODAY = datetime.date(2026, 11, 10)
 JOBS = {j["url"].rsplit("/", 1)[1]: j for j in json.loads((ROOT / "tests/fixtures/sample_jobs.json").read_text())}
 
 KEEP = {"1": "egypt", "2": "gulf", "4": "europe", "6": "remote", "11": "gulf", "12": "egypt",
@@ -17,16 +21,22 @@ DROP = {"3": "senior", "5": "visa", "7": "remote", "8": "nationals", "9": "Engli
 
 def test_kept_jobs_land_in_the_right_region():
     for n, region in KEEP.items():
-        job, why = analyze(JOBS[n], PROFILE)
+        job, why = analyze(JOBS[n], PROFILE, today=TODAY)
         assert job, f"job {n} dropped: {why}"
         assert job["region"] == region
 
 
 def test_dropped_jobs_have_the_right_reason():
     for n, word in DROP.items():
-        job, why = analyze(JOBS[n], PROFILE)
+        job, why = analyze(JOBS[n], PROFILE, today=TODAY)
         assert job is None, f"job {n} should be dropped"
         assert word.lower() in why.lower(), f"job {n}: {why}"
+
+
+
+def test_old_jobs_are_dropped():
+    job, why = analyze(JOBS["1"], PROFILE, today=TODAY + datetime.timedelta(days=60))
+    assert job is None and "30 days" in why
 
 
 def test_visa_negation_wins():

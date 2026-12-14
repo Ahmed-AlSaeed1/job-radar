@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T18:57+00:00",
- "today": "2026-12-13",
+ "generated_at": "2026-12-14T20:39+00:00",
+ "today": "2026-12-14",
  "demo": false,
  "first_run": false,
  "profile": {
@@ -93,267 +93,58 @@
  },
  "jobs": [
   {
-   "id": "a963099ed357",
-   "title": "Trading Site Reliability Engineer",
-   "company": "Imc",
-   "location": "London",
+   "id": "947510778706",
+   "title": "UAV System Engineer - Data Operations (All genders)",
+   "company": "Skdse",
+   "location": "Munich, Bavaria",
    "region": "europe",
    "remote": false,
-   "role": "devops",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/imc/trading-site-reliability-engineer-london-360800",
+   "role": "sysadmin",
+   "url": "https://www.arbeitnow.com/jobs/companies/skdse/uav-system-engineer-data-operations-all-genders-munich-bavaria-64679",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-11",
-   "score": 87,
-   "matched": [
-    "bash",
-    "linux",
-    "ha_clustering",
-    "networking"
-   ],
-   "partial": [
-    "kubernetes",
-    "python"
-   ],
-   "missing": [],
-   "years": 2,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-13",
-   "is_new": true
-  },
-  {
-   "id": "622b5729816f",
-   "title": "Network Infrastructure Engineer",
-   "company": "Transficc",
-   "location": "London",
-   "region": "europe",
-   "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/transficc/network-infrastructure-engineer-london-93165",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-12",
-   "score": 85,
-   "matched": [
-    "bash",
-    "linux",
-    "grafana",
-    "networking",
-    "firewalls"
-   ],
-   "partial": [
-    "terraform",
-    "ansible",
-    "python"
-   ],
-   "missing": [],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-13",
-   "is_new": true
-  },
-  {
-   "id": "6dbd80637241",
-   "title": "Cloud Infrastructure Support Engineer",
-   "company": "Radiant",
-   "location": "London",
-   "region": "europe",
-   "remote": false,
-   "role": "cloud",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/radiant/cloud-infrastructure-support-engineer-london-257869",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-12",
+   "posted_at": "2026-12-14",
    "score": 80,
    "matched": [
-    "linux"
+    "bash"
    ],
    "partial": [
-    "incident"
+    "python"
    ],
    "missing": [],
-   "years": 3,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-13",
-   "is_new": true
-  },
-  {
-   "id": "2edb95b879d7",
-   "title": "IT Operations Engineer",
-   "company": "Olix",
-   "location": "London, UK",
-   "region": "europe",
-   "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/it-operations-engineer-london-349574",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-12",
-   "score": 77,
-   "matched": [
-    "bash",
-    "linux",
-    "networking",
-    "firewalls"
-   ],
-   "partial": [
-    "python"
-   ],
-   "missing": [
-    "powershell"
-   ],
    "years": null,
    "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-13",
+   "langs_nice": [
+    "German"
+   ],
+   "first_seen": "2026-12-14",
    "is_new": true
   },
   {
-   "id": "891360f6a4a1",
-   "title": "Infrastructure Engineer",
-   "company": "Olix",
-   "location": "London, UK",
-   "region": "europe",
-   "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/infrastructure-engineer-london-435284",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-12",
-   "score": 70,
-   "matched": [
-    "aws",
-    "bash",
-    "networking",
-    "firewalls"
-   ],
-   "partial": [
-    "kubernetes",
-    "terraform",
-    "ansible",
-    "cicd",
-    "python"
-   ],
-   "missing": [
-    "vault"
-   ],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-13",
-   "is_new": true
-  },
-  {
-   "id": "b97709a6aa62",
-   "title": "DevOps Engineer (Mid-Level)",
-   "company": "Valleysoft",
-   "location": "Cairo, Egypt",
+   "id": "bd2c924ed2c0",
+   "title": "Junior Odoo System Admin /Consultant",
+   "company": "Company",
+   "location": "Nasr City, Egypt",
    "region": "egypt",
    "remote": false,
-   "role": "devops",
-   "url": "https://jobs.workable.com/view/wRDcX8hmCMENBpvRMPCqya/devops-engineer-(mid-level)-in-cairo-at-valleysoft",
+   "role": "sysadmin",
+   "url": "https://jobs.workable.com/view/8Dc2X7U7sxtE8JzDu159Wd/hybrid-junior-odoo-system-admin-%2Fconsultant-in-nasr-city-at-company",
    "source": "Workable",
-   "posted_at": "2026-12-13",
-   "score": 61,
+   "posted_at": "2026-12-14",
+   "score": 65,
    "matched": [
-    "aws",
-    "bash",
     "linux",
-    "haproxy",
-    "networking"
+    "backup_dr"
    ],
    "partial": [
-    "azure",
-    "docker",
-    "kubernetes",
-    "cicd",
-    "git",
     "python"
    ],
    "missing": [
-    "helm",
-    "gitlab_ci",
-    "kafka"
+    "postgresql"
    ],
-   "years": 2,
+   "years": 1,
    "visa": null,
    "langs_nice": [],
-   "first_seen": "2026-12-13",
-   "is_new": true
-  },
-  {
-   "id": "7e83f14b653b",
-   "title": "Platform Engineer",
-   "company": "Cuspai",
-   "location": "London, UK",
-   "region": "europe",
-   "remote": false,
-   "role": "devops",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/cuspai/platform-engineer-london-252091",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-13",
-   "score": 49,
-   "matched": [
-    "aws",
-    "firewalls"
-   ],
-   "partial": [
-    "kubernetes",
-    "terraform",
-    "cicd",
-    "python"
-   ],
-   "missing": [
-    "gcp",
-    "helm",
-    "argocd"
-   ],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-13",
-   "is_new": true
-  },
-  {
-   "id": "b3e194a8e9af",
-   "title": "Salesforce Cloud Solution Architect",
-   "company": "Kryptos Technologies limited",
-   "location": "London",
-   "region": "europe",
-   "remote": false,
-   "role": "cloud",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/kryptos-technologies-limited/salesforce-cloud-solution-architect-london-25278",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-11",
-   "score": null,
-   "matched": [],
-   "partial": [],
-   "missing": [],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-13",
-   "is_new": true
-  },
-  {
-   "id": "84f6b2873c1f",
-   "title": "Cloud Platform Network Architect (Saudi Arabia)",
-   "company": "Eram Talent",
-   "location": "Dhahran, Saudi Arabia",
-   "region": "gulf",
-   "remote": false,
-   "role": "cloud",
-   "url": "https://jobs.workable.com/view/7oGMUGB8raYUmpgZW9Chji/cloud-platform-network-architect-(saudi-arabia)-in-dhahran-at-eram-talent",
-   "source": "Workable",
-   "posted_at": "2026-12-10",
-   "score": null,
-   "matched": [
-    "networking"
-   ],
-   "partial": [],
-   "missing": [],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-13",
+   "first_seen": "2026-12-14",
    "is_new": true
   },
   {
@@ -381,6 +172,35 @@
     "Portuguese"
    ],
    "first_seen": "2026-11-10",
+   "is_new": false
+  },
+  {
+   "id": "a963099ed357",
+   "title": "Trading Site Reliability Engineer",
+   "company": "Imc",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "role": "devops",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/imc/trading-site-reliability-engineer-london-360800",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-11",
+   "score": 87,
+   "matched": [
+    "bash",
+    "linux",
+    "ha_clustering",
+    "networking"
+   ],
+   "partial": [
+    "kubernetes",
+    "python"
+   ],
+   "missing": [],
+   "years": 2,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -414,6 +234,37 @@
    "is_new": false
   },
   {
+   "id": "622b5729816f",
+   "title": "Network Infrastructure Engineer",
+   "company": "Transficc",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "role": "infra",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/transficc/network-infrastructure-engineer-london-93165",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-12",
+   "score": 85,
+   "matched": [
+    "bash",
+    "linux",
+    "grafana",
+    "networking",
+    "firewalls"
+   ],
+   "partial": [
+    "terraform",
+    "ansible",
+    "python"
+   ],
+   "missing": [],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
    "id": "cddd72d538da",
    "title": "Linux Kernel Engineer",
    "company": "Canonical",
@@ -441,6 +292,31 @@
    "visa": null,
    "langs_nice": [],
    "first_seen": "2026-11-10",
+   "is_new": false
+  },
+  {
+   "id": "6dbd80637241",
+   "title": "Cloud Infrastructure Support Engineer",
+   "company": "Radiant",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "role": "cloud",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/radiant/cloud-infrastructure-support-engineer-london-257869",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-12",
+   "score": 80,
+   "matched": [
+    "linux"
+   ],
+   "partial": [
+    "incident"
+   ],
+   "missing": [],
+   "years": 3,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -496,33 +372,33 @@
    "is_new": false
   },
   {
-   "id": "440fe41b4e87",
-   "title": "DevOps Engineer IAM (Ping AM/DS/IDM)",
-   "company": "Swisscom",
-   "location": "Rotterdam, Zuid-Holland, Netherlands",
+   "id": "2edb95b879d7",
+   "title": "IT Operations Engineer",
+   "company": "Olix",
+   "location": "London, UK",
    "region": "europe",
    "remote": false,
-   "role": "devops",
-   "url": "https://www.arbeitnow.nl/jobs/companies/swisscom/devops-engineer-iam-ping-am-ds-idm-rotterdam-28111",
+   "role": "infra",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/it-operations-engineer-london-349574",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-06",
-   "score": 76,
+   "posted_at": "2026-12-12",
+   "score": 77,
    "matched": [
+    "bash",
     "linux",
-    "networking"
+    "networking",
+    "firewalls"
    ],
    "partial": [
-    "docker",
-    "kubernetes",
-    "cicd"
+    "python"
    ],
-   "missing": [],
+   "missing": [
+    "powershell"
+   ],
    "years": null,
-   "visa": "yes",
-   "langs_nice": [
-    "Dutch"
-   ],
-   "first_seen": "2026-12-12",
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -603,6 +479,40 @@
    "visa": null,
    "langs_nice": [],
    "first_seen": "2026-11-30",
+   "is_new": false
+  },
+  {
+   "id": "891360f6a4a1",
+   "title": "Infrastructure Engineer",
+   "company": "Olix",
+   "location": "London, UK",
+   "region": "europe",
+   "remote": false,
+   "role": "infra",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/infrastructure-engineer-london-435284",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-12",
+   "score": 70,
+   "matched": [
+    "aws",
+    "bash",
+    "networking",
+    "firewalls"
+   ],
+   "partial": [
+    "kubernetes",
+    "terraform",
+    "ansible",
+    "cicd",
+    "python"
+   ],
+   "missing": [
+    "vault"
+   ],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -855,64 +765,6 @@
    "is_new": false
   },
   {
-   "id": "36f54a078b41",
-   "title": "Forward Deployed Infrastructure Engineer, New Grad - UK Government",
-   "company": "Palantir",
-   "location": "London, United Kingdom",
-   "region": "europe",
-   "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/palantir/forward-deployed-infrastructure-engineer-new-grad-uk-government-london-united-kingdom-189200",
-   "source": "Arbeitnow UK",
-   "posted_at": "2026-12-11",
-   "score": 64,
-   "matched": [
-    "bash",
-    "haproxy"
-   ],
-   "partial": [
-    "python",
-    "incident"
-   ],
-   "missing": [
-    "golang"
-   ],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-12",
-   "is_new": false
-  },
-  {
-   "id": "b39c1edd3ada",
-   "title": "Forward Deployed Infrastructure Engineer - UK Government",
-   "company": "Palantir",
-   "location": "London, United Kingdom",
-   "region": "europe",
-   "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/palantir/forward-deployed-infrastructure-engineer-uk-government-london-united-kingdom-351860",
-   "source": "Arbeitnow UK",
-   "posted_at": "2026-12-11",
-   "score": 64,
-   "matched": [
-    "bash",
-    "haproxy"
-   ],
-   "partial": [
-    "python",
-    "incident"
-   ],
-   "missing": [
-    "golang"
-   ],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-12",
-   "is_new": false
-  },
-  {
    "id": "4df60cb8970b",
    "title": "Site Reliability Engineer - Core platform (f/m/d)",
    "company": "Exoscale",
@@ -1012,27 +864,41 @@
    "is_new": false
   },
   {
-   "id": "0cb648855817",
-   "title": "Forward Deployed Reliability Engineer",
-   "company": "Palantir",
-   "location": "London, United Kingdom",
-   "region": "europe",
+   "id": "b97709a6aa62",
+   "title": "DevOps Engineer (Mid-Level)",
+   "company": "Valleysoft",
+   "location": "Cairo, Egypt",
+   "region": "egypt",
    "remote": false,
    "role": "devops",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/palantir/forward-deployed-reliability-engineer-london-united-kingdom-54617",
-   "source": "Arbeitnow UK",
-   "posted_at": "2026-12-11",
-   "score": 60,
-   "matched": [],
-   "partial": [
-    "python",
-    "incident"
+   "url": "https://jobs.workable.com/view/wRDcX8hmCMENBpvRMPCqya/devops-engineer-(mid-level)-in-cairo-at-valleysoft",
+   "source": "Workable",
+   "posted_at": "2026-12-13",
+   "score": 61,
+   "matched": [
+    "aws",
+    "bash",
+    "linux",
+    "haproxy",
+    "networking"
    ],
-   "missing": [],
-   "years": null,
-   "visa": "unknown",
+   "partial": [
+    "azure",
+    "docker",
+    "kubernetes",
+    "cicd",
+    "git",
+    "python"
+   ],
+   "missing": [
+    "helm",
+    "gitlab_ci",
+    "kafka"
+   ],
+   "years": 2,
+   "visa": null,
    "langs_nice": [],
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -1641,6 +1507,39 @@
    "is_new": false
   },
   {
+   "id": "7e83f14b653b",
+   "title": "Platform Engineer",
+   "company": "Cuspai",
+   "location": "London, UK",
+   "region": "europe",
+   "remote": false,
+   "role": "devops",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cuspai/platform-engineer-london-252091",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-13",
+   "score": 49,
+   "matched": [
+    "aws",
+    "firewalls"
+   ],
+   "partial": [
+    "kubernetes",
+    "terraform",
+    "cicd",
+    "python"
+   ],
+   "missing": [
+    "gcp",
+    "helm",
+    "argocd"
+   ],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
    "id": "4376b6d52638",
    "title": "DevSecOps Engineer",
    "company": "Bjak",
@@ -1736,92 +1635,6 @@
    "is_new": false
   },
   {
-   "id": "20266e3921e0",
-   "title": "Software Engineer - Data Infrastructure",
-   "company": "Woven By Toyota",
-   "location": "London",
-   "region": "europe",
-   "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/woven-by-toyota/software-engineer-data-infrastructure-london-164934",
-   "source": "Arbeitnow UK",
-   "posted_at": "2026-12-11",
-   "score": 37,
-   "matched": [
-    "aws"
-   ],
-   "partial": [
-    "azure",
-    "python"
-   ],
-   "missing": [
-    "gcp",
-    "elk",
-    "kafka"
-   ],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-12",
-   "is_new": false
-  },
-  {
-   "id": "80772a589b8b",
-   "title": "Backend Software Engineer - Infrastructure, Foundations",
-   "company": "Palantir",
-   "location": "London, United Kingdom",
-   "region": "europe",
-   "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/palantir/backend-software-engineer-infrastructure-foundations-london-united-kingdom-473114",
-   "source": "Arbeitnow UK",
-   "posted_at": "2026-12-11",
-   "score": 36,
-   "matched": [],
-   "partial": [
-    "kubernetes",
-    "git",
-    "python"
-   ],
-   "missing": [
-    "elk",
-    "kafka"
-   ],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-12",
-   "is_new": false
-  },
-  {
-   "id": "9ad7465b4094",
-   "title": "Backend Software Engineer - Infrastructure",
-   "company": "Palantir",
-   "location": "London, United Kingdom",
-   "region": "europe",
-   "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/palantir/backend-software-engineer-infrastructure-london-united-kingdom-80460",
-   "source": "Arbeitnow UK",
-   "posted_at": "2026-12-11",
-   "score": 36,
-   "matched": [],
-   "partial": [
-    "kubernetes",
-    "git",
-    "python"
-   ],
-   "missing": [
-    "elk",
-    "kafka"
-   ],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-12",
-   "is_new": false
-  },
-  {
    "id": "0a2fe88158b0",
    "title": "Devops Engineer (AWS)",
    "company": "Devop.One",
@@ -1847,28 +1660,68 @@
    "langs_nice": [],
    "first_seen": "2026-11-10",
    "is_new": false
+  },
+  {
+   "id": "510386f98a18",
+   "title": "Salesforce Cloud Solution Architect",
+   "company": "Kryptos Technologies limited",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "role": "cloud",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/kryptos-technologies-limited/salesforce-cloud-solution-architect-london-25278",
+   "source": "Arbeitnow UK",
+   "posted_at": "2026-12-11",
+   "score": null,
+   "matched": [],
+   "partial": [],
+   "missing": [],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-12",
+   "is_new": false
+  },
+  {
+   "id": "84f6b2873c1f",
+   "title": "Cloud Platform Network Architect (Saudi Arabia)",
+   "company": "Eram Talent",
+   "location": "Dhahran, Saudi Arabia",
+   "region": "gulf",
+   "remote": false,
+   "role": "cloud",
+   "url": "https://jobs.workable.com/view/7oGMUGB8raYUmpgZW9Chji/cloud-platform-network-architect-(saudi-arabia)-in-dhahran-at-eram-talent",
+   "source": "Workable",
+   "posted_at": "2026-12-10",
+   "score": null,
+   "matched": [
+    "networking"
+   ],
+   "partial": [],
+   "missing": [],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-13",
+   "is_new": false
   }
  ],
  "gaps": {
   "missing": [
    [
     "golang",
-    14
-   ],
-   [
-    "elk",
     12
    ],
    [
     "gcp",
-    10
+    9
+   ],
+   [
+    "elk",
+    9
    ],
    [
     "argocd",
-    7
-   ],
-   [
-    "kafka",
     7
    ],
    [
@@ -1880,15 +1733,19 @@
     5
    ],
    [
+    "postgresql",
+    5
+   ],
+   [
+    "kafka",
+    4
+   ],
+   [
     "vault",
     4
    ],
    [
     "cloudformation",
-    4
-   ],
-   [
-    "postgresql",
     4
    ],
    [
@@ -1915,61 +1772,62 @@
   "partial": [
    [
     "python",
-    34
+    30
    ],
    [
     "kubernetes",
-    31
+    28
    ],
    [
     "cicd",
-    24
+    23
    ],
    [
     "git",
-    20
-   ],
-   [
-    "docker",
-    17
+    18
    ],
    [
     "terraform",
     17
    ],
    [
+    "docker",
+    16
+   ],
+   [
     "azure",
-    12
+    11
    ],
    [
     "github_actions",
     9
    ],
    [
-    "incident",
-    8
-   ],
-   [
     "ansible",
     6
+   ],
+   [
+    "jenkins",
+    5
    ]
   ]
  },
  "dropped": {
-  "title not a target role": 5520,
-  "senior/lead title": 260,
-  "posted more than 30 days ago": 151,
-  "location outside Egypt / Gulf / Europe": 22,
-  "ad is not written in English": 14,
-  "asks for 5+ years": 10,
-  "duplicate": 9,
-  "remote but limited to another country": 5,
+  "title not a target role": 5459,
+  "senior/lead title": 271,
+  "posted more than 30 days ago": 149,
+  "location outside Egypt / Gulf / Europe": 20,
+  "ad is not written in English": 16,
+  "asks for 5+ years": 9,
+  "duplicate": 8,
+  "remote but limited to another country": 6,
+  "requires German": 3,
   "not enough infra keywords": 3,
+  "no visa sponsorship": 2,
+  "requires French": 2,
   "asks for 6+ years": 2,
-  "requires German": 2,
   "asks for 15+ years": 2,
   "asks for 7+ years": 2,
-  "requires French": 1,
   "nationals only": 1
  },
  "sources": [
@@ -1985,7 +1843,7 @@
    "name": "trivago",
    "kind": "company",
    "ok": true,
-   "fetched": 18,
+   "fetched": 15,
    "kept": 1,
    "ats": "greenhouse:trivago"
   },
@@ -1993,7 +1851,7 @@
    "name": "Mollie",
    "kind": "company",
    "ok": true,
-   "fetched": 49,
+   "fetched": 47,
    "kept": 1,
    "ats": "ashby:mollie"
   },
@@ -2029,38 +1887,6 @@
    "kept": 0
   },
   {
-   "name": "Robusta",
-   "kind": "company",
-   "ok": true,
-   "fetched": 86,
-   "kept": 0,
-   "ats": "workable:robusta"
-  },
-  {
-   "name": "Lucidya",
-   "kind": "company",
-   "ok": true,
-   "fetched": 52,
-   "kept": 0,
-   "ats": "workable:lucidya"
-  },
-  {
-   "name": "Careem",
-   "kind": "company",
-   "ok": true,
-   "fetched": 8,
-   "kept": 0,
-   "ats": "greenhouse:careem"
-  },
-  {
-   "name": "Tamara",
-   "kind": "company",
-   "ok": true,
-   "fetched": 38,
-   "kept": 0,
-   "ats": "greenhouse:tamara"
-  },
-  {
    "name": "Brimore",
    "kind": "company",
    "ok": true,
@@ -2076,10 +1902,42 @@
    "kept": 0
   },
   {
+   "name": "Lucidya",
+   "kind": "company",
+   "ok": true,
+   "fetched": 54,
+   "kept": 0,
+   "ats": "workable:lucidya"
+  },
+  {
+   "name": "Careem",
+   "kind": "company",
+   "ok": true,
+   "fetched": 8,
+   "kept": 0,
+   "ats": "greenhouse:careem"
+  },
+  {
+   "name": "Robusta",
+   "kind": "company",
+   "ok": true,
+   "fetched": 84,
+   "kept": 0,
+   "ats": "workable:robusta"
+  },
+  {
+   "name": "Tamara",
+   "kind": "company",
+   "ok": true,
+   "fetched": 38,
+   "kept": 0,
+   "ats": "greenhouse:tamara"
+  },
+  {
    "name": "arbeitnow",
    "kind": "board",
    "ok": true,
-   "fetched": 2281,
+   "fetched": 2255,
    "kept": 0
   },
   {
@@ -2091,12 +1949,11 @@
    "ats": "ashby:leantech"
   },
   {
-   "name": "Foodics",
-   "kind": "company",
+   "name": "arbeitnow_uk",
+   "kind": "board",
    "ok": true,
-   "fetched": 31,
-   "kept": 0,
-   "ats": "workable:foodics"
+   "fetched": 500,
+   "kept": 0
   },
   {
    "name": "Salla",
@@ -2107,17 +1964,18 @@
    "ats": "workable:salla"
   },
   {
-   "name": "arbeitnow_uk",
-   "kind": "board",
+   "name": "Foodics",
+   "kind": "company",
    "ok": true,
-   "fetched": 500,
-   "kept": 0
+   "fetched": 33,
+   "kept": 0,
+   "ats": "workable:foodics"
   },
   {
    "name": "N26",
    "kind": "company",
    "ok": true,
-   "fetched": 27,
+   "fetched": 24,
    "kept": 0,
    "ats": "greenhouse:n26"
   },
@@ -2125,7 +1983,7 @@
    "name": "Adyen",
    "kind": "company",
    "ok": true,
-   "fetched": 239,
+   "fetched": 235,
    "kept": 0,
    "ats": "greenhouse:adyen"
   },
@@ -2138,51 +1996,12 @@
    "ats": "greenhouse:wolt"
   },
   {
-   "name": "himalayas",
-   "kind": "board",
-   "ok": true,
-   "fetched": 109,
-   "kept": 0
-  },
-  {
    "name": "HelloFresh",
    "kind": "company",
    "ok": true,
-   "fetched": 356,
+   "fetched": 342,
    "kept": 0,
    "ats": "greenhouse:hellofresh"
-  },
-  {
-   "name": "Bolt",
-   "kind": "company",
-   "ok": true,
-   "fetched": 5,
-   "kept": 0,
-   "ats": "lever:boltjobs"
-  },
-  {
-   "name": "GetYourGuide",
-   "kind": "company",
-   "ok": true,
-   "fetched": 76,
-   "kept": 0,
-   "ats": "ashby:getyourguide"
-  },
-  {
-   "name": "Spotify",
-   "kind": "company",
-   "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "ats": "lever:spotify"
-  },
-  {
-   "name": "Celonis",
-   "kind": "company",
-   "ok": true,
-   "fetched": 250,
-   "kept": 0,
-   "ats": "greenhouse:celonis"
   },
   {
    "name": "Delivery Hero",
@@ -2193,20 +2012,59 @@
    "ats": "smartrecruiters:DeliveryHero"
   },
   {
+   "name": "Bolt",
+   "kind": "company",
+   "ok": true,
+   "fetched": 5,
+   "kept": 0,
+   "ats": "lever:boltjobs"
+  },
+  {
+   "name": "Spotify",
+   "kind": "company",
+   "ok": true,
+   "fetched": 0,
+   "kept": 0,
+   "ats": "lever:spotify"
+  },
+  {
+   "name": "GetYourGuide",
+   "kind": "company",
+   "ok": true,
+   "fetched": 80,
+   "kept": 0,
+   "ats": "ashby:getyourguide"
+  },
+  {
+   "name": "Celonis",
+   "kind": "company",
+   "ok": true,
+   "fetched": 250,
+   "kept": 0,
+   "ats": "greenhouse:celonis"
+  },
+  {
+   "name": "himalayas",
+   "kind": "board",
+   "ok": true,
+   "fetched": 109,
+   "kept": 0
+  },
+  {
+   "name": "SumUp",
+   "kind": "company",
+   "ok": true,
+   "fetched": 334,
+   "kept": 0,
+   "ats": "greenhouse:sumup"
+  },
+  {
    "name": "Personio",
    "kind": "company",
    "ok": true,
    "fetched": 1,
    "kept": 0,
    "ats": "recruitee:personio"
-  },
-  {
-   "name": "SumUp",
-   "kind": "company",
-   "ok": true,
-   "fetched": 341,
-   "kept": 0,
-   "ats": "greenhouse:sumup"
   },
   {
    "name": "Contentful",
@@ -2220,7 +2078,7 @@
    "name": "Grafana Labs",
    "kind": "company",
    "ok": true,
-   "fetched": 116,
+   "fetched": 118,
    "kept": 0,
    "ats": "greenhouse:grafanalabs"
   },
@@ -2228,7 +2086,7 @@
    "name": "GitLab",
    "kind": "company",
    "ok": true,
-   "fetched": 229,
+   "fetched": 228,
    "kept": 0,
    "ats": "greenhouse:gitlab"
   },
@@ -2236,7 +2094,7 @@
    "name": "Elastic",
    "kind": "company",
    "ok": true,
-   "fetched": 341,
+   "fetched": 335,
    "kept": 0,
    "ats": "greenhouse:elastic"
   },
@@ -2244,24 +2102,8 @@
    "name": "workable",
    "kind": "board",
    "ok": true,
-   "fetched": 153,
+   "fetched": 157,
    "kept": 0
-  },
-  {
-   "name": "Kitopi",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['kitopi'])"
-  },
-  {
-   "name": "Property Finder",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['propertyfinder'])"
   },
   {
    "name": "Tabby",
@@ -2272,12 +2114,20 @@
    "error": "not found (no public job board found for slugs ['tabby'])"
   },
   {
-   "name": "Anghami",
+   "name": "Property Finder",
    "kind": "company",
    "ok": false,
    "fetched": 0,
    "kept": 0,
-   "error": "not found (no public job board found for slugs ['anghami'])"
+   "error": "not found (no public job board found for slugs ['propertyfinder'])"
+  },
+  {
+   "name": "Kitopi",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['kitopi'])"
   },
   {
    "name": "Bayzat",
@@ -2288,28 +2138,12 @@
    "error": "not found (no public job board found for slugs ['bayzat'])"
   },
   {
-   "name": "Deriv",
+   "name": "Anghami",
    "kind": "company",
    "ok": false,
    "fetched": 0,
    "kept": 0,
-   "error": "not found (no public job board found for slugs ['deriv'])"
-  },
-  {
-   "name": "Klarna",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['klarna'])"
-  },
-  {
-   "name": "Deel",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['deel'])"
+   "error": "not found (no public job board found for slugs ['anghami'])"
   },
   {
    "name": "Trade Republic",
@@ -2320,12 +2154,12 @@
    "error": "not found (no public job board found for slugs ['traderepublic'])"
   },
   {
-   "name": "Noon",
+   "name": "Klarna",
    "kind": "company",
    "ok": false,
    "fetched": 0,
    "kept": 0,
-   "error": "not found (no public job board found for slugs ['noon', 'nooncom'])"
+   "error": "not found (no public job board found for slugs ['klarna'])"
   },
   {
    "name": "Taxfix",
@@ -2334,6 +2168,30 @@
    "fetched": 0,
    "kept": 0,
    "error": "not found (no public job board found for slugs ['taxfix'])"
+  },
+  {
+   "name": "Deel",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['deel'])"
+  },
+  {
+   "name": "Noon",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['noon', 'nooncom'])"
+  },
+  {
+   "name": "Deriv",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['deriv'])"
   }
  ],
  "career_links": [

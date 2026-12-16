@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:10+00:00",
+ "generated_at": "2026-12-16T15:15+00:00",
  "today": "2026-12-16",
  "demo": false,
  "first_run": false,
@@ -128,62 +128,113 @@
    "is_new": true
   },
   {
-   "id": "78e69e2fbf71",
-   "title": "IT Operations Engineer",
-   "company": "Olix",
-   "location": "London, UK",
-   "region": "europe",
+   "id": "e8a0798534ca",
+   "title": "Cloud Engineer",
+   "company": "Goodman Masson Muscat",
+   "location": "Muscat, Oman",
+   "region": "gulf",
    "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/it-operations-engineer-london-349574",
-   "source": "Arbeitnow UK",
-   "posted_at": "2026-12-12",
-   "score": 77,
+   "role": "cloud",
+   "url": "https://jobs.workable.com/view/pVNjTXp2joxxyJATcZju6b/cloud-engineer-in-muscat-at-goodman-masson-muscat",
+   "source": "Workable",
+   "posted_at": "2026-12-16",
+   "score": 68,
    "matched": [
+    "aws",
     "bash",
     "linux",
+    "windows_server",
+    "vmware",
+    "virtualization",
+    "haproxy",
     "networking",
-    "firewalls"
+    "firewalls",
+    "backup_dr",
+    "cert_aws"
    ],
    "partial": [
-    "python"
+    "azure",
+    "docker",
+    "kubernetes",
+    "terraform",
+    "cicd",
+    "python",
+    "incident"
    ],
    "missing": [
-    "powershell"
+    "gcp",
+    "cloudformation",
+    "powershell",
+    "hyperv"
    ],
-   "years": null,
+   "years": 3,
    "visa": "unknown",
    "langs_nice": [],
    "first_seen": "2026-12-16",
    "is_new": true
   },
   {
-   "id": "84ca398e7f4a",
-   "title": "Infrastructure Engineer",
-   "company": "Olix",
-   "location": "London, UK",
+   "id": "a9f55ca2ee66",
+   "title": "Freelance DevOps Engineer, Drupal Hosting and CI/CD (m/f/d), part-time, remote",
+   "company": "B-works",
+   "location": "Berlin",
+   "region": "europe",
+   "remote": true,
+   "role": "devops",
+   "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-devops-engineer-drupal-hosting-and-ci-cd-part-time-remote-berlin-69098",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-16",
+   "score": 66,
+   "matched": [
+    "linux",
+    "nginx",
+    "apache",
+    "redis",
+    "backup_dr"
+   ],
+   "partial": [
+    "docker",
+    "kubernetes",
+    "cicd",
+    "github_actions",
+    "git",
+    "mysql"
+   ],
+   "missing": [
+    "gitlab_ci",
+    "postgresql"
+   ],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [
+    "German"
+   ],
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "db9430f8dfee",
+   "title": "Site Reliability Engineer",
+   "company": "Elevenlabs",
+   "location": "United Kingdom",
    "region": "europe",
    "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/infrastructure-engineer-london-435284",
-   "source": "Arbeitnow UK",
-   "posted_at": "2026-12-12",
-   "score": 70,
+   "role": "devops",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/site-reliability-engineer-united-kingdom-434305",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-16",
+   "score": 63,
    "matched": [
     "aws",
-    "bash",
-    "networking",
-    "firewalls"
+    "backup_dr"
    ],
    "partial": [
     "kubernetes",
-    "terraform",
-    "ansible",
-    "cicd",
-    "python"
+    "incident",
+    "storage"
    ],
    "missing": [
-    "vault"
+    "gcp"
    ],
    "years": null,
    "visa": "unknown",
@@ -423,6 +474,39 @@
    "is_new": true
   },
   {
+   "id": "7ee8fb9f651c",
+   "title": "Platform Engineer",
+   "company": "Cuspai",
+   "location": "London, UK",
+   "region": "europe",
+   "remote": false,
+   "role": "devops",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cuspai/platform-engineer-london-252091",
+   "source": "Arbeitnow UK",
+   "posted_at": "2026-12-13",
+   "score": 49,
+   "matched": [
+    "aws",
+    "firewalls"
+   ],
+   "partial": [
+    "kubernetes",
+    "terraform",
+    "cicd",
+    "python"
+   ],
+   "missing": [
+    "gcp",
+    "helm",
+    "argocd"
+   ],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
    "id": "ff4c60b95333",
    "title": "Enterprise Platform Engineer, EMEA",
    "company": "Abnormal.ai",
@@ -580,58 +664,6 @@
    "visa": null,
    "langs_nice": [],
    "first_seen": "2026-11-10",
-   "is_new": false
-  },
-  {
-   "id": "947510778706",
-   "title": "UAV System Engineer - Data Operations (All genders)",
-   "company": "Skdse",
-   "location": "Munich, Bavaria",
-   "region": "europe",
-   "remote": false,
-   "role": "sysadmin",
-   "url": "https://www.arbeitnow.com/jobs/companies/skdse/uav-system-engineer-data-operations-all-genders-munich-bavaria-64679",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-14",
-   "score": 80,
-   "matched": [
-    "bash"
-   ],
-   "partial": [
-    "python"
-   ],
-   "missing": [],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [
-    "German"
-   ],
-   "first_seen": "2026-12-14",
-   "is_new": false
-  },
-  {
-   "id": "a6bee98077bc",
-   "title": "Cloud Infrastructure Support Engineer",
-   "company": "Radiant",
-   "location": "London",
-   "region": "europe",
-   "remote": false,
-   "role": "cloud",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/radiant/cloud-infrastructure-support-engineer-london-257869",
-   "source": "Arbeitnow UK",
-   "posted_at": "2026-12-12",
-   "score": 80,
-   "matched": [
-    "linux"
-   ],
-   "partial": [
-    "incident"
-   ],
-   "missing": [],
-   "years": 3,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-12",
    "is_new": false
   },
   {
@@ -1249,35 +1281,6 @@
    "is_new": false
   },
   {
-   "id": "7546dbad739f",
-   "title": "Kernel Build Automation Engineer - Ubuntu Linux",
-   "company": "Canonical",
-   "location": "Remote Worldwide",
-   "region": "remote",
-   "remote": true,
-   "role": "sysadmin",
-   "url": "https://himalayas.app/companies/canonical/jobs/kernel-build-automation-engineer-ubuntu-linux-9239413834?utm_source=api",
-   "source": "Himalayas",
-   "posted_at": "2026-11-19",
-   "score": 56,
-   "matched": [
-    "linux"
-   ],
-   "partial": [
-    "cicd",
-    "git",
-    "python"
-   ],
-   "missing": [
-    "golang"
-   ],
-   "years": null,
-   "visa": null,
-   "langs_nice": [],
-   "first_seen": "2026-11-10",
-   "is_new": false
-  },
-  {
    "id": "a223f4feb076",
    "title": "DevOps Delivery Engineer",
    "company": "Euronet – Payments Infrastructure Segment",
@@ -1525,39 +1528,6 @@
    "is_new": false
   },
   {
-   "id": "7e83f14b653b",
-   "title": "Platform Engineer",
-   "company": "Cuspai",
-   "location": "London, UK",
-   "region": "europe",
-   "remote": false,
-   "role": "devops",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/cuspai/platform-engineer-london-252091",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-13",
-   "score": 49,
-   "matched": [
-    "aws",
-    "firewalls"
-   ],
-   "partial": [
-    "kubernetes",
-    "terraform",
-    "cicd",
-    "python"
-   ],
-   "missing": [
-    "gcp",
-    "helm",
-    "argocd"
-   ],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-13",
-   "is_new": false
-  },
-  {
    "id": "4376b6d52638",
    "title": "DevSecOps Engineer",
    "company": "Bjak",
@@ -1706,15 +1676,15 @@
  "gaps": {
   "missing": [
    [
-    "golang",
-    12
+    "gcp",
+    13
    ],
    [
     "argocd",
     11
    ],
    [
-    "gcp",
+    "golang",
     11
    ],
    [
@@ -1730,7 +1700,11 @@
     6
    ],
    [
-    "active_directory",
+    "postgresql",
+    5
+   ],
+   [
+    "gitlab_ci",
     4
    ],
    [
@@ -1738,27 +1712,23 @@
     4
    ],
    [
-    "vault",
+    "active_directory",
     4
-   ],
-   [
-    "postgresql",
-    4
-   ],
-   [
-    "gitlab_ci",
-    3
    ],
    [
     "m365",
     3
    ],
    [
-    "serverless",
-    2
+    "cloudformation",
+    3
    ],
    [
-    "cloudformation",
+    "vault",
+    3
+   ],
+   [
+    "serverless",
     2
    ],
    [
@@ -1768,15 +1738,15 @@
   ],
   "partial": [
    [
-    "python",
-    27
-   ],
-   [
     "kubernetes",
-    26
+    28
    ],
    [
     "cicd",
+    24
+   ],
+   [
+    "python",
     24
    ],
    [
@@ -1784,24 +1754,24 @@
     18
    ],
    [
+    "docker",
+    17
+   ],
+   [
     "git",
     17
    ],
    [
-    "docker",
-    15
-   ],
-   [
     "azure",
-    12
+    13
    ],
    [
     "github_actions",
-    11
+    12
    ],
    [
     "incident",
-    9
+    10
    ],
    [
     "jenkins",
@@ -1810,16 +1780,16 @@
   ]
  },
  "dropped": {
-  "title not a target role": 5476,
-  "senior/lead title": 254,
+  "title not a target role": 5516,
+  "senior/lead title": 243,
   "posted more than 30 days ago": 150,
-  "location outside Egypt / Gulf / Europe": 21,
-  "ad is not written in English": 14,
-  "asks for 5+ years": 7,
-  "remote but limited to another country": 7,
-  "requires German": 6,
+  "location outside Egypt / Gulf / Europe": 18,
+  "ad is not written in English": 16,
+  "requires German": 7,
+  "asks for 5+ years": 6,
+  "not enough infra keywords": 6,
   "duplicate": 6,
-  "not enough infra keywords": 4,
+  "remote but limited to another country": 5,
   "requires French": 2,
   "asks for 6+ years": 2,
   "no visa sponsorship": 2,
@@ -1831,7 +1801,7 @@
    "name": "Thndr",
    "kind": "company",
    "ok": true,
-   "fetched": 19,
+   "fetched": 16,
    "kept": 1,
    "ats": "ashby:thndr"
   },
@@ -1839,7 +1809,7 @@
    "name": "trivago",
    "kind": "company",
    "ok": true,
-   "fetched": 16,
+   "fetched": 17,
    "kept": 1,
    "ats": "greenhouse:trivago"
   },
@@ -1850,13 +1820,6 @@
    "fetched": 320,
    "kept": 1,
    "ats": "greenhouse:canonical"
-  },
-  {
-   "name": "remotive",
-   "kind": "board",
-   "ok": true,
-   "fetched": 22,
-   "kept": 0
   },
   {
    "name": "Swvl",
@@ -1883,12 +1846,26 @@
    "ats": "workable:robusta"
   },
   {
+   "name": "remotive",
+   "kind": "board",
+   "ok": true,
+   "fetched": 24,
+   "kept": 0
+  },
+  {
    "name": "Lucidya",
    "kind": "company",
    "ok": true,
    "fetched": 53,
    "kept": 0,
    "ats": "workable:lucidya"
+  },
+  {
+   "name": "remoteok",
+   "kind": "board",
+   "ok": true,
+   "fetched": 100,
+   "kept": 0
   },
   {
    "name": "Careem",
@@ -1899,17 +1876,10 @@
    "ats": "greenhouse:careem"
   },
   {
-   "name": "remoteok",
-   "kind": "board",
-   "ok": true,
-   "fetched": 100,
-   "kept": 0
-  },
-  {
    "name": "Tamara",
    "kind": "company",
    "ok": true,
-   "fetched": 39,
+   "fetched": 42,
    "kept": 0,
    "ats": "greenhouse:tamara"
   },
@@ -1925,7 +1895,7 @@
    "name": "arbeitnow",
    "kind": "board",
    "ok": true,
-   "fetched": 2277,
+   "fetched": 2299,
    "kept": 0
   },
   {
@@ -1940,7 +1910,7 @@
    "name": "Foodics",
    "kind": "company",
    "ok": true,
-   "fetched": 33,
+   "fetched": 32,
    "kept": 0,
    "ats": "workable:foodics"
   },
@@ -1963,22 +1933,15 @@
    "name": "N26",
    "kind": "company",
    "ok": true,
-   "fetched": 26,
+   "fetched": 27,
    "kept": 0,
    "ats": "greenhouse:n26"
-  },
-  {
-   "name": "himalayas",
-   "kind": "board",
-   "ok": true,
-   "fetched": 111,
-   "kept": 0
   },
   {
    "name": "Adyen",
    "kind": "company",
    "ok": true,
-   "fetched": 232,
+   "fetched": 233,
    "kept": 0,
    "ats": "greenhouse:adyen"
   },
@@ -1986,15 +1949,22 @@
    "name": "Wolt",
    "kind": "company",
    "ok": true,
-   "fetched": 201,
+   "fetched": 203,
    "kept": 0,
    "ats": "greenhouse:wolt"
+  },
+  {
+   "name": "himalayas",
+   "kind": "board",
+   "ok": true,
+   "fetched": 112,
+   "kept": 0
   },
   {
    "name": "HelloFresh",
    "kind": "company",
    "ok": true,
-   "fetched": 347,
+   "fetched": 343,
    "kept": 0,
    "ats": "greenhouse:hellofresh"
   },
@@ -2007,44 +1977,20 @@
    "ats": "smartrecruiters:DeliveryHero"
   },
   {
+   "name": "GetYourGuide",
+   "kind": "company",
+   "ok": true,
+   "fetched": 78,
+   "kept": 0,
+   "ats": "ashby:getyourguide"
+  },
+  {
    "name": "Spotify",
    "kind": "company",
    "ok": true,
    "fetched": 0,
    "kept": 0,
    "ats": "lever:spotify"
-  },
-  {
-   "name": "GetYourGuide",
-   "kind": "company",
-   "ok": true,
-   "fetched": 80,
-   "kept": 0,
-   "ats": "ashby:getyourguide"
-  },
-  {
-   "name": "Celonis",
-   "kind": "company",
-   "ok": true,
-   "fetched": 247,
-   "kept": 0,
-   "ats": "greenhouse:celonis"
-  },
-  {
-   "name": "Personio",
-   "kind": "company",
-   "ok": true,
-   "fetched": 1,
-   "kept": 0,
-   "ats": "recruitee:personio"
-  },
-  {
-   "name": "SumUp",
-   "kind": "company",
-   "ok": true,
-   "fetched": 334,
-   "kept": 0,
-   "ats": "greenhouse:sumup"
   },
   {
    "name": "Bolt",
@@ -2055,10 +2001,26 @@
    "ats": "lever:boltjobs"
   },
   {
+   "name": "Celonis",
+   "kind": "company",
+   "ok": true,
+   "fetched": 247,
+   "kept": 0,
+   "ats": "greenhouse:celonis"
+  },
+  {
+   "name": "SumUp",
+   "kind": "company",
+   "ok": true,
+   "fetched": 329,
+   "kept": 0,
+   "ats": "greenhouse:sumup"
+  },
+  {
    "name": "Mollie",
    "kind": "company",
    "ok": true,
-   "fetched": 44,
+   "fetched": 42,
    "kept": 0,
    "ats": "ashby:mollie"
   },
@@ -2071,10 +2033,18 @@
    "ats": "greenhouse:contentful"
   },
   {
+   "name": "Personio",
+   "kind": "company",
+   "ok": true,
+   "fetched": 1,
+   "kept": 0,
+   "ats": "recruitee:personio"
+  },
+  {
    "name": "Grafana Labs",
    "kind": "company",
    "ok": true,
-   "fetched": 120,
+   "fetched": 122,
    "kept": 0,
    "ats": "greenhouse:grafanalabs"
   },
@@ -2082,7 +2052,7 @@
    "name": "GitLab",
    "kind": "company",
    "ok": true,
-   "fetched": 235,
+   "fetched": 237,
    "kept": 0,
    "ats": "greenhouse:gitlab"
   },
@@ -2090,7 +2060,7 @@
    "name": "Elastic",
    "kind": "company",
    "ok": true,
-   "fetched": 302,
+   "fetched": 305,
    "kept": 0,
    "ats": "greenhouse:elastic"
   },
@@ -2098,16 +2068,16 @@
    "name": "workable",
    "kind": "board",
    "ok": true,
-   "fetched": 156,
+   "fetched": 159,
    "kept": 0
   },
   {
-   "name": "Tabby",
+   "name": "Property Finder",
    "kind": "company",
    "ok": false,
    "fetched": 0,
    "kept": 0,
-   "error": "not found (no public job board found for slugs ['tabby'])"
+   "error": "not found (no public job board found for slugs ['propertyfinder'])"
   },
   {
    "name": "Kitopi",
@@ -2116,6 +2086,14 @@
    "fetched": 0,
    "kept": 0,
    "error": "not found (no public job board found for slugs ['kitopi'])"
+  },
+  {
+   "name": "Tabby",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['tabby'])"
   },
   {
    "name": "Anghami",
@@ -2142,12 +2120,12 @@
    "error": "not found (no public job board found for slugs ['bayzat'])"
   },
   {
-   "name": "Property Finder",
+   "name": "Deriv",
    "kind": "company",
    "ok": false,
    "fetched": 0,
    "kept": 0,
-   "error": "not found (no public job board found for slugs ['propertyfinder'])"
+   "error": "not found (no public job board found for slugs ['deriv'])"
   },
   {
    "name": "Noon",
@@ -2156,14 +2134,6 @@
    "fetched": 0,
    "kept": 0,
    "error": "not found (no public job board found for slugs ['noon', 'nooncom'])"
-  },
-  {
-   "name": "Deriv",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['deriv'])"
   },
   {
    "name": "Klarna",

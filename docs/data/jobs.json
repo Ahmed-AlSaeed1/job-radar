@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T11:16+00:00",
- "today": "2026-12-22",
+ "generated_at": "2026-12-23T11:20+00:00",
+ "today": "2026-12-23",
  "demo": false,
  "first_run": false,
  "profile": {
@@ -93,24 +93,50 @@
  },
  "jobs": [
   {
-   "id": "4c40bd18a69e",
-   "title": "Site Reliability Engineer",
-   "company": "Deepl",
-   "location": "London",
+   "id": "1aed0479e6be",
+   "title": "Data Center Engineer",
+   "company": "Nsc Global",
+   "location": "UK-London",
+   "region": "europe",
+   "remote": false,
+   "role": "infra",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/nsc-global/data-center-engineer-london-428529",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-22",
+   "score": 100,
+   "matched": [
+    "networking",
+    "backup_dr"
+   ],
+   "partial": [],
+   "missing": [],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-23",
+   "is_new": true
+  },
+  {
+   "id": "78348107daa0",
+   "title": "Kubernetes Platform Engineer",
+   "company": "Schubergphilis",
+   "location": "Rotterdam",
    "region": "europe",
    "remote": false,
    "role": "devops",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/deepl/site-reliability-engineer-london-318547",
+   "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/kubernetes-platform-engineer-rotterdam-69751",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-21",
-   "score": 64,
+   "posted_at": "2026-12-22",
+   "score": 69,
    "matched": [
     "aws",
-    "grafana"
+    "linux",
+    "networking"
    ],
    "partial": [
+    "azure",
     "kubernetes",
-    "incident"
+    "terraform"
    ],
    "missing": [
     "argocd"
@@ -118,31 +144,133 @@
    "years": null,
    "visa": "unknown",
    "langs_nice": [],
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-12-23",
    "is_new": true
   },
   {
-   "id": "1d3f828fd190",
-   "title": "1270 | DevSecOps Engineer (English and French)",
-   "company": "Intetics 2",
-   "location": "France",
+   "id": "d69af8b79c92",
+   "title": "Infrastructure Engineer, Data",
+   "company": "Telnyx",
+   "location": "London",
    "region": "europe",
-   "remote": true,
+   "remote": false,
+   "role": "infra",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/telnyx/infrastructure-engineer-data-london-48914",
+   "source": "Arbeitnow UK",
+   "posted_at": "2026-12-20",
+   "score": 61,
+   "matched": [
+    "aws",
+    "bash",
+    "linux",
+    "ha_clustering",
+    "prometheus",
+    "grafana",
+    "redis",
+    "backup_dr"
+   ],
+   "partial": [
+    "azure",
+    "kubernetes",
+    "terraform",
+    "ansible",
+    "python",
+    "mysql"
+   ],
+   "missing": [
+    "gcp",
+    "elk",
+    "postgresql",
+    "kafka",
+    "rabbitmq"
+   ],
+   "years": 3,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-23",
+   "is_new": true
+  },
+  {
+   "id": "2182b77e3cc8",
+   "title": "Data Reliability Engineer (TrustFlow)",
+   "company": "All Your BI",
+   "location": "Berlin",
+   "region": "europe",
+   "remote": false,
    "role": "devops",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-1270-devsecops-engineer-english-and-french-france-189347",
+   "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/data-reliability-engineer-trustflow-berlin-56027",
    "source": "Arbeitnow",
    "posted_at": "2026-12-22",
    "score": 60,
    "matched": [],
    "partial": [
-    "cicd",
-    "devsecops"
+    "azure",
+    "python"
    ],
    "missing": [],
    "years": null,
    "visa": "unknown",
    "langs_nice": [],
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-12-23",
+   "is_new": true
+  },
+  {
+   "id": "bbec9bc6516c",
+   "title": "Platform Engineer",
+   "company": "Cogna",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "role": "devops",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cogna/platform-engineer-london-236617",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-22",
+   "score": 55,
+   "matched": [
+    "aws",
+    "haproxy",
+    "networking"
+   ],
+   "partial": [
+    "azure",
+    "kubernetes",
+    "terraform",
+    "git",
+    "python",
+    "incident"
+   ],
+   "missing": [
+    "golang",
+    "datadog",
+    "postgresql"
+   ],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-23",
+   "is_new": true
+  },
+  {
+   "id": "42870365a99f",
+   "title": "Software Engineer - Cloud",
+   "company": "Priva",
+   "location": "De Lier, Zuid-Holland, Netherlands",
+   "region": "europe",
+   "remote": false,
+   "role": "cloud",
+   "url": "https://www.arbeitnow.nl/jobs/companies/priva/software-engineer-cloud-de-lier-194915",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-22",
+   "score": null,
+   "matched": [],
+   "partial": [
+    "azure"
+   ],
+   "missing": [],
+   "years": 3,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-23",
    "is_new": true
   },
   {
@@ -295,38 +423,6 @@
    "is_new": false
   },
   {
-   "id": "ba0d249a3c91",
-   "title": "AI Compute Infrastructure Engineer II",
-   "company": "Payward",
-   "location": "United Kingdom",
-   "region": "europe",
-   "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/ai-compute-infrastructure-engineer-ii-london-280572",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-19",
-   "score": 68,
-   "matched": [
-    "aws",
-    "linux",
-    "networking"
-   ],
-   "partial": [
-    "kubernetes",
-    "python",
-    "incident",
-    "storage"
-   ],
-   "missing": [
-    "golang"
-   ],
-   "years": 3,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-19",
-   "is_new": false
-  },
-  {
    "id": "ee4fadd71179",
    "title": "DevOps",
    "company": "Hivex",
@@ -472,6 +568,35 @@
    "is_new": false
   },
   {
+   "id": "4c40bd18a69e",
+   "title": "Site Reliability Engineer",
+   "company": "Deepl",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "role": "devops",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/deepl/site-reliability-engineer-london-318547",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-21",
+   "score": 64,
+   "matched": [
+    "aws",
+    "grafana"
+   ],
+   "partial": [
+    "kubernetes",
+    "incident"
+   ],
+   "missing": [
+    "argocd"
+   ],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-22",
+   "is_new": false
+  },
+  {
    "id": "4df60cb8970b",
    "title": "Site Reliability Engineer - Core platform (f/m/d)",
    "company": "Exoscale",
@@ -534,80 +659,27 @@
    "is_new": false
   },
   {
-   "id": "29c5a08a8c95",
-   "title": "Server & Infrastructure Engineer - NaturalMotion Games",
-   "company": "Zyngacareers",
-   "location": "London",
+   "id": "1d3f828fd190",
+   "title": "1270 | DevSecOps Engineer (English and French)",
+   "company": "Intetics 2",
+   "location": "France",
    "region": "europe",
-   "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/zyngacareers/server-infrastructure-engineer-naturalmotion-games-london-150539",
-   "source": "Arbeitnow UK",
-   "posted_at": "2026-12-18",
-   "score": 62,
-   "matched": [
-    "aws",
-    "ha_clustering"
-   ],
+   "remote": true,
+   "role": "devops",
+   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-1270-devsecops-engineer-english-and-french-france-189347",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-22",
+   "score": 60,
+   "matched": [],
    "partial": [
-    "docker",
-    "kubernetes",
-    "terraform",
     "cicd",
-    "jenkins",
-    "git",
-    "python"
+    "devsecops"
    ],
-   "missing": [
-    "golang"
-   ],
+   "missing": [],
    "years": null,
    "visa": "unknown",
    "langs_nice": [],
-   "first_seen": "2026-12-20",
-   "is_new": false
-  },
-  {
-   "id": "17cb57575d36",
-   "title": "Infrastructure Engineer, Data",
-   "company": "Telnyx",
-   "location": "London",
-   "region": "europe",
-   "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/telnyx/infrastructure-engineer-data-london-48914",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-20",
-   "score": 61,
-   "matched": [
-    "aws",
-    "bash",
-    "linux",
-    "ha_clustering",
-    "prometheus",
-    "grafana",
-    "redis",
-    "backup_dr"
-   ],
-   "partial": [
-    "azure",
-    "kubernetes",
-    "terraform",
-    "ansible",
-    "python",
-    "mysql"
-   ],
-   "missing": [
-    "gcp",
-    "elk",
-    "postgresql",
-    "kafka",
-    "rabbitmq"
-   ],
-   "years": 3,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-21",
+   "first_seen": "2026-12-22",
    "is_new": false
   },
   {
@@ -868,30 +940,41 @@
    "is_new": false
   },
   {
-   "id": "f50d490ca2ef",
-   "title": "Cloud Engineer - London - Theodo UK",
-   "company": "Theodo",
-   "location": "London",
-   "region": "europe",
-   "remote": false,
-   "role": "cloud",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/theodo/cloud-engineer-london-theodo-uk-137262",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-20",
-   "score": 53,
+   "id": "22b9e38b1f65",
+   "title": "AI Infrastructure Engineer III",
+   "company": "Mozn",
+   "location": "Remote Worldwide",
+   "region": "remote",
+   "remote": true,
+   "role": "infra",
+   "url": "https://himalayas.app/companies/mozn-ai/jobs/ai-infrastructure-engineer-iii?utm_source=api",
+   "source": "Himalayas",
+   "posted_at": "2026-12-22",
+   "score": 54,
    "matched": [
-    "aws"
+    "aws",
+    "bash",
+    "prometheus",
+    "grafana"
    ],
    "partial": [
-    "terraform"
+    "azure",
+    "kubernetes",
+    "terraform",
+    "ansible",
+    "cicd",
+    "python"
    ],
    "missing": [
-    "serverless"
+    "gcp",
+    "helm",
+    "argocd",
+    "elk"
    ],
-   "years": null,
-   "visa": "unknown",
+   "years": 4,
+   "visa": null,
    "langs_nice": [],
-   "first_seen": "2026-12-21",
+   "first_seen": "2026-11-10",
    "is_new": false
   },
   {
@@ -920,6 +1003,33 @@
    "visa": "unknown",
    "langs_nice": [],
    "first_seen": "2026-12-17",
+   "is_new": false
+  },
+  {
+   "id": "f50d490ca2ef",
+   "title": "Cloud Engineer - London - Theodo UK",
+   "company": "Theodo",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "role": "cloud",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/theodo/cloud-engineer-london-theodo-uk-137262",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-20",
+   "score": 53,
+   "matched": [
+    "aws"
+   ],
+   "partial": [
+    "terraform"
+   ],
+   "missing": [
+    "serverless"
+   ],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-21",
    "is_new": false
   },
   {
@@ -953,37 +1063,6 @@
    "visa": null,
    "langs_nice": [],
    "first_seen": "2026-11-10",
-   "is_new": false
-  },
-  {
-   "id": "c406d0e66509",
-   "title": "Site Reliability Engineer (London)",
-   "company": "Edra",
-   "location": "London",
-   "region": "europe",
-   "remote": false,
-   "role": "devops",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/edra/site-reliability-engineer-london-154633",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-19",
-   "score": 49,
-   "matched": [
-    "aws"
-   ],
-   "partial": [
-    "docker",
-    "github_actions",
-    "git",
-    "python"
-   ],
-   "missing": [
-    "gcp",
-    "postgresql"
-   ],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-21",
    "is_new": false
   },
   {
@@ -1220,7 +1299,11 @@
   "missing": [
    [
     "golang",
-    11
+    10
+   ],
+   [
+    "argocd",
+    5
    ],
    [
     "vault",
@@ -1235,11 +1318,11 @@
     4
    ],
    [
-    "argocd",
-    3
+    "elk",
+    4
    ],
    [
-    "elk",
+    "datadog",
     3
    ],
    [
@@ -1251,7 +1334,7 @@
     2
    ],
    [
-    "datadog",
+    "helm",
     2
    ],
    [
@@ -1263,26 +1346,22 @@
     2
    ],
    [
+    "puppet",
+    2
+   ],
+   [
     "kafka",
     2
    ],
    [
     "rabbitmq",
     2
-   ],
-   [
-    "serverless",
-    2
-   ],
-   [
-    "puppet",
-    2
    ]
   ],
   "partial": [
    [
     "kubernetes",
-    21
+    22
    ],
    [
     "python",
@@ -1293,48 +1372,47 @@
     16
    ],
    [
-    "docker",
+    "terraform",
     14
    ],
    [
-    "terraform",
+    "docker",
+    12
+   ],
+   [
+    "azure",
     12
    ],
    [
     "git",
-    9
-   ],
-   [
-    "azure",
-    7
+    8
    ],
    [
     "incident",
     6
    ],
    [
-    "github_actions",
+    "ansible",
     5
    ],
    [
-    "jenkins",
+    "github_actions",
     4
    ]
   ]
  },
  "dropped": {
-  "title not a target role": 5320,
-  "senior/lead title": 178,
-  "posted more than 30 days ago": 61,
+  "title not a target role": 5298,
+  "senior/lead title": 172,
+  "posted more than 30 days ago": 60,
   "location outside Egypt / Gulf / Europe": 26,
   "ad is not written in English": 12,
-  "duplicate": 8,
-  "remote but limited to another country": 5,
-  "not enough infra keywords": 4,
+  "requires German": 9,
+  "duplicate": 7,
+  "remote but limited to another country": 6,
+  "not enough infra keywords": 5,
   "asks for 5+ years": 4,
-  "requires German": 3,
   "requires French": 2,
-  "asks for 6+ years": 2,
   "asks for 10+ years": 1,
   "asks for 9+ years": 1,
   "asks for 8+ years": 1,
@@ -1374,19 +1452,19 @@
    "ats": "workable:swvl"
   },
   {
-   "name": "remotive",
-   "kind": "board",
-   "ok": true,
-   "fetched": 26,
-   "kept": 0
-  },
-  {
    "name": "CEQUENS",
    "kind": "company",
    "ok": true,
    "fetched": 10,
    "kept": 0,
    "ats": "workable:cequens"
+  },
+  {
+   "name": "remotive",
+   "kind": "board",
+   "ok": true,
+   "fetched": 24,
+   "kept": 0
   },
   {
    "name": "Careem",
@@ -1405,6 +1483,14 @@
    "ats": "workable:lucidya"
   },
   {
+   "name": "Tamara",
+   "kind": "company",
+   "ok": true,
+   "fetched": 47,
+   "kept": 0,
+   "ats": "greenhouse:tamara"
+  },
+  {
    "name": "Brimore",
    "kind": "company",
    "ok": true,
@@ -1413,25 +1499,17 @@
    "ats": "smartrecruiters:brimore"
   },
   {
-   "name": "Tamara",
-   "kind": "company",
-   "ok": true,
-   "fetched": 46,
-   "kept": 0,
-   "ats": "greenhouse:tamara"
-  },
-  {
    "name": "remoteok",
    "kind": "board",
    "ok": true,
-   "fetched": 99,
+   "fetched": 100,
    "kept": 0
   },
   {
    "name": "arbeitnow",
    "kind": "board",
    "ok": true,
-   "fetched": 2295,
+   "fetched": 2298,
    "kept": 0
   },
   {
@@ -1446,7 +1524,7 @@
    "name": "Foodics",
    "kind": "company",
    "ok": true,
-   "fetched": 32,
+   "fetched": 30,
    "kept": 0,
    "ats": "workable:foodics"
   },
@@ -1474,20 +1552,28 @@
    "ats": "greenhouse:n26"
   },
   {
+   "name": "Adyen",
+   "kind": "company",
+   "ok": true,
+   "fetched": 200,
+   "kept": 0,
+   "ats": "greenhouse:adyen"
+  },
+  {
    "name": "Wolt",
    "kind": "company",
    "ok": true,
-   "fetched": 184,
+   "fetched": 186,
    "kept": 0,
    "ats": "greenhouse:wolt"
   },
   {
-   "name": "Adyen",
+   "name": "HelloFresh",
    "kind": "company",
    "ok": true,
-   "fetched": 201,
+   "fetched": 330,
    "kept": 0,
-   "ats": "greenhouse:adyen"
+   "ats": "greenhouse:hellofresh"
   },
   {
    "name": "himalayas",
@@ -1497,28 +1583,12 @@
    "kept": 0
   },
   {
-   "name": "HelloFresh",
-   "kind": "company",
-   "ok": true,
-   "fetched": 335,
-   "kept": 0,
-   "ats": "greenhouse:hellofresh"
-  },
-  {
    "name": "Bolt",
    "kind": "company",
    "ok": true,
    "fetched": 5,
    "kept": 0,
    "ats": "lever:boltjobs"
-  },
-  {
-   "name": "Spotify",
-   "kind": "company",
-   "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "ats": "lever:spotify"
   },
   {
    "name": "GetYourGuide",
@@ -1537,14 +1607,6 @@
    "ats": "greenhouse:celonis"
   },
   {
-   "name": "SumUp",
-   "kind": "company",
-   "ok": true,
-   "fetched": 318,
-   "kept": 0,
-   "ats": "greenhouse:sumup"
-  },
-  {
    "name": "Delivery Hero",
    "kind": "company",
    "ok": true,
@@ -1553,12 +1615,20 @@
    "ats": "smartrecruiters:DeliveryHero"
   },
   {
-   "name": "Personio",
+   "name": "Spotify",
    "kind": "company",
    "ok": true,
-   "fetched": 1,
+   "fetched": 0,
    "kept": 0,
-   "ats": "recruitee:personio"
+   "ats": "lever:spotify"
+  },
+  {
+   "name": "SumUp",
+   "kind": "company",
+   "ok": true,
+   "fetched": 316,
+   "kept": 0,
+   "ats": "greenhouse:sumup"
   },
   {
    "name": "Mollie",
@@ -1572,15 +1642,23 @@
    "name": "Contentful",
    "kind": "company",
    "ok": true,
-   "fetched": 16,
+   "fetched": 14,
    "kept": 0,
    "ats": "greenhouse:contentful"
+  },
+  {
+   "name": "Personio",
+   "kind": "company",
+   "ok": true,
+   "fetched": 1,
+   "kept": 0,
+   "ats": "recruitee:personio"
   },
   {
    "name": "Grafana Labs",
    "kind": "company",
    "ok": true,
-   "fetched": 104,
+   "fetched": 97,
    "kept": 0,
    "ats": "greenhouse:grafanalabs"
   },
@@ -1588,7 +1666,7 @@
    "name": "GitLab",
    "kind": "company",
    "ok": true,
-   "fetched": 230,
+   "fetched": 233,
    "kept": 0,
    "ats": "greenhouse:gitlab"
   },
@@ -1596,7 +1674,7 @@
    "name": "Elastic",
    "kind": "company",
    "ok": true,
-   "fetched": 328,
+   "fetched": 318,
    "kept": 0,
    "ats": "greenhouse:elastic"
   },
@@ -1617,20 +1695,20 @@
    "error": "not found (no public job board found for slugs ['tabby'])"
   },
   {
-   "name": "Property Finder",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['propertyfinder'])"
-  },
-  {
    "name": "Kitopi",
    "kind": "company",
    "ok": false,
    "fetched": 0,
    "kept": 0,
    "error": "not found (no public job board found for slugs ['kitopi'])"
+  },
+  {
+   "name": "Property Finder",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['propertyfinder'])"
   },
   {
    "name": "Anghami",
@@ -1649,12 +1727,12 @@
    "error": "not found (no public job board found for slugs ['traderepublic'])"
   },
   {
-   "name": "Bayzat",
+   "name": "Noon",
    "kind": "company",
    "ok": false,
    "fetched": 0,
    "kept": 0,
-   "error": "not found (no public job board found for slugs ['bayzat'])"
+   "error": "not found (no public job board found for slugs ['noon', 'nooncom'])"
   },
   {
    "name": "workable",
@@ -1673,20 +1751,20 @@
    "error": "not found (no public job board found for slugs ['deriv'])"
   },
   {
-   "name": "Noon",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['noon', 'nooncom'])"
-  },
-  {
    "name": "Klarna",
    "kind": "company",
    "ok": false,
    "fetched": 0,
    "kept": 0,
    "error": "not found (no public job board found for slugs ['klarna'])"
+  },
+  {
+   "name": "Bayzat",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['bayzat'])"
   },
   {
    "name": "Taxfix",

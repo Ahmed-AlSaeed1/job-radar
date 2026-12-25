@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T11:19+00:00",
- "today": "2026-12-24",
+ "generated_at": "2026-12-25T11:26+00:00",
+ "today": "2026-12-25",
  "demo": false,
  "first_run": false,
  "profile": {
@@ -93,137 +93,98 @@
  },
  "jobs": [
   {
-   "id": "ca71f393624a",
-   "title": "Data Center Engineer",
-   "company": "Nsc Global",
-   "location": "UK-London",
+   "id": "f8b58b13259b",
+   "title": "System Engineer",
+   "company": "Northwave Cyber Security",
+   "location": "Utrecht, Utrecht, Netherlands",
    "region": "europe",
    "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nsc-global/data-center-engineer-london-428529",
-   "source": "Arbeitnow UK",
-   "posted_at": "2026-12-22",
-   "score": 100,
+   "role": "sysadmin",
+   "url": "https://www.arbeitnow.nl/jobs/companies/northwave-cyber-security/system-engineer-utrecht-291495",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-25",
+   "score": 90,
    "matched": [
+    "linux",
     "networking",
-    "backup_dr"
+    "firewalls"
    ],
-   "partial": [],
+   "partial": [
+    "azure"
+   ],
    "missing": [],
    "years": null,
    "visa": "unknown",
    "langs_nice": [],
-   "first_seen": "2026-12-24",
+   "first_seen": "2026-12-25",
    "is_new": true
   },
   {
-   "id": "6ca2d248ab8f",
-   "title": "Mid-Level DevOps Engineer - 1 Year - Remote - Octopus by RTG",
-   "company": "Robusta Technology Group",
-   "location": "Remote Worldwide",
-   "region": "remote",
-   "remote": true,
-   "role": "devops",
-   "url": "https://himalayas.app/companies/robusta-technology-group/jobs/mid-level-devops-engineer-1-year-remote-octopus-by-rtg?utm_source=api",
-   "source": "Himalayas",
-   "posted_at": "2026-12-24",
-   "score": 63,
-   "matched": [
-    "aws",
-    "bash",
-    "linux",
-    "networking"
-   ],
-   "partial": [
-    "azure",
-    "docker",
-    "kubernetes",
-    "terraform",
-    "cicd",
-    "git",
-    "python"
-   ],
-   "missing": [
-    "gcp",
-    "powershell"
-   ],
-   "years": 3,
-   "visa": null,
-   "langs_nice": [],
-   "first_seen": "2026-12-24",
-   "is_new": true
-  },
-  {
-   "id": "57223560991f",
-   "title": "Platform Engineer",
-   "company": "Cogna",
-   "location": "London",
-   "region": "europe",
-   "remote": false,
-   "role": "devops",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/cogna/platform-engineer-london-236617",
-   "source": "Arbeitnow UK",
-   "posted_at": "2026-12-22",
-   "score": 55,
-   "matched": [
-    "aws",
-    "haproxy",
-    "networking"
-   ],
-   "partial": [
-    "azure",
-    "kubernetes",
-    "terraform",
-    "git",
-    "python",
-    "incident"
-   ],
-   "missing": [
-    "golang",
-    "datadog",
-    "postgresql"
-   ],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-24",
-   "is_new": true
-  },
-  {
-   "id": "40237fb31bc0",
-   "title": "DevSecOps Engineer",
-   "company": "Würth Cloud Services GmbH",
+   "id": "227d0b523988",
+   "title": "IT Operations",
+   "company": "Prior Labs",
    "location": "Berlin",
    "region": "europe",
    "remote": false,
-   "role": "devops",
-   "url": "https://www.arbeitnow.com/jobs/companies/wurth-cloud-services-gmbh/devsecops-engineer-berlin-390897",
+   "role": "infra",
+   "url": "https://www.arbeitnow.com/jobs/companies/prior-labs/it-operations-berlin-35910",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-23",
-   "score": 45,
+   "posted_at": "2026-12-24",
+   "score": 80,
    "matched": [
-    "aws"
+    "networking"
+   ],
+   "partial": [
+    "git"
+   ],
+   "missing": [],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-25",
+   "is_new": true
+  },
+  {
+   "id": "2499b46e176d",
+   "title": "System Engineer (f/m/d)",
+   "company": "Spread Group",
+   "location": "Leipzig, Sachsen, Germany",
+   "region": "europe",
+   "remote": false,
+   "role": "sysadmin",
+   "url": "https://www.arbeitnow.com/jobs/companies/spread-group/system-engineer-leipzig-444121",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-24",
+   "score": 68,
+   "matched": [
+    "linux",
+    "virtualization",
+    "prometheus",
+    "grafana",
+    "haproxy",
+    "networking",
+    "firewalls",
+    "backup_dr"
    ],
    "partial": [
     "docker",
     "kubernetes",
-    "cicd",
-    "github_actions",
+    "terraform",
+    "ansible",
     "git",
-    "python",
-    "incident",
-    "devsecops"
+    "storage"
    ],
    "missing": [
-    "serverless",
-    "openshift",
-    "cloudformation",
+    "puppet",
+    "hyperv",
     "vault"
    ],
-   "years": 3,
+   "years": null,
    "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-24",
+   "langs_nice": [
+    "German"
+   ],
+   "first_seen": "2026-12-25",
    "is_new": true
   },
   {
@@ -383,32 +344,6 @@
    "is_new": false
   },
   {
-   "id": "cc9c9f4f6661",
-   "title": "IT System Engineer",
-   "company": "Contentsquare",
-   "location": "Paris Area, France",
-   "region": "europe",
-   "remote": false,
-   "role": "sysadmin",
-   "url": "https://www.arbeitnow.fr/jobs/companies/contentsquare/it-system-engineer-paris-area-france-357254",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-20",
-   "score": 67,
-   "matched": [
-    "bash",
-    "windows_server"
-   ],
-   "partial": [],
-   "missing": [
-    "m365"
-   ],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-21",
-   "is_new": false
-  },
-  {
    "id": "b39fe5994cd6",
    "title": "Software Engineer - Cloud Images",
    "company": "Canonical",
@@ -529,6 +464,43 @@
    "is_new": false
   },
   {
+   "id": "6ca2d248ab8f",
+   "title": "Mid-Level DevOps Engineer - 1 Year - Remote - Octopus by RTG",
+   "company": "Robusta Technology Group",
+   "location": "Remote Worldwide",
+   "region": "remote",
+   "remote": true,
+   "role": "devops",
+   "url": "https://himalayas.app/companies/robusta-technology-group/jobs/mid-level-devops-engineer-1-year-remote-octopus-by-rtg?utm_source=api",
+   "source": "Himalayas",
+   "posted_at": "2026-12-24",
+   "score": 63,
+   "matched": [
+    "aws",
+    "bash",
+    "linux",
+    "networking"
+   ],
+   "partial": [
+    "azure",
+    "docker",
+    "kubernetes",
+    "terraform",
+    "cicd",
+    "git",
+    "python"
+   ],
+   "missing": [
+    "gcp",
+    "powershell"
+   ],
+   "years": 3,
+   "visa": null,
+   "langs_nice": [],
+   "first_seen": "2026-12-24",
+   "is_new": false
+  },
+  {
    "id": "2182b77e3cc8",
    "title": "Data Reliability Engineer (TrustFlow)",
    "company": "All Your BI",
@@ -574,36 +546,6 @@
    "visa": "unknown",
    "langs_nice": [],
    "first_seen": "2026-12-22",
-   "is_new": false
-  },
-  {
-   "id": "04ccdef0d24a",
-   "title": "System Engineer - Telecommunications & Mobility - 6 to 12 Months Contract",
-   "company": "Belmont Lavan Ltd",
-   "location": "Amsterdam, Netherlands",
-   "region": "europe",
-   "remote": false,
-   "role": "sysadmin",
-   "url": "https://www.arbeitnow.nl/jobs/companies/belmont-lavan-ltd/system-engineer-telecommunications-mobility-6-to-12-months-contract-amsterdam-385683",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-17",
-   "score": 60,
-   "matched": [
-    "networking",
-    "firewalls",
-    "backup_dr"
-   ],
-   "partial": [
-    "incident"
-   ],
-   "missing": [
-    "m365",
-    "cisco"
-   ],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-18",
    "is_new": false
   },
   {
@@ -869,6 +811,43 @@
    "is_new": false
   },
   {
+   "id": "40237fb31bc0",
+   "title": "DevSecOps Engineer",
+   "company": "Würth Cloud Services GmbH",
+   "location": "Berlin",
+   "region": "europe",
+   "remote": false,
+   "role": "devops",
+   "url": "https://www.arbeitnow.com/jobs/companies/wurth-cloud-services-gmbh/devsecops-engineer-berlin-390897",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-23",
+   "score": 45,
+   "matched": [
+    "aws"
+   ],
+   "partial": [
+    "docker",
+    "kubernetes",
+    "cicd",
+    "github_actions",
+    "git",
+    "python",
+    "incident",
+    "devsecops"
+   ],
+   "missing": [
+    "serverless",
+    "openshift",
+    "cloudformation",
+    "vault"
+   ],
+   "years": 3,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-24",
+   "is_new": false
+  },
+  {
    "id": "99a7a28d9d18",
    "title": "Adoption Specialist - Infrastructure & Agentic",
    "company": "Jobgether",
@@ -1030,11 +1009,11 @@
   "missing": [
    [
     "golang",
-    9
+    8
    ],
    [
     "vault",
-    5
+    6
    ],
    [
     "argocd",
@@ -1065,23 +1044,23 @@
     2
    ],
    [
-    "datadog",
-    2
+    "puppet",
+    1
    ],
    [
-    "cisco",
-    2
-   ],
-   [
-    "m365",
-    2
-   ],
-   [
-    "postgresql",
-    2
+    "hyperv",
+    1
    ],
    [
     "openshift",
+    1
+   ],
+   [
+    "datadog",
+    1
+   ],
+   [
+    "cisco",
     1
    ],
    [
@@ -1095,20 +1074,20 @@
     16
    ],
    [
-    "python",
-    15
-   ],
-   [
     "cicd",
     14
    ],
    [
+    "python",
+    14
+   ],
+   [
     "docker",
-    10
+    11
    ],
    [
     "git",
-    10
+    11
    ],
    [
     "terraform",
@@ -1123,28 +1102,28 @@
     5
    ],
    [
-    "incident",
-    5
+    "jenkins",
+    3
    ],
    [
-    "jenkins",
+    "ansible",
     3
    ]
   ]
  },
  "dropped": {
-  "title not a target role": 5311,
-  "senior/lead title": 166,
+  "title not a target role": 5258,
+  "senior/lead title": 164,
   "posted more than 30 days ago": 59,
-  "location outside Egypt / Gulf / Europe": 24,
-  "ad is not written in English": 8,
-  "not enough infra keywords": 6,
-  "remote but limited to another country": 5,
+  "location outside Egypt / Gulf / Europe": 16,
+  "remote but limited to another country": 7,
+  "not enough infra keywords": 7,
   "requires German": 5,
+  "ad is not written in English": 5,
+  "asks for 7+ years": 2,
   "asks for 5+ years": 2,
   "asks for 10+ years": 1,
-  "asks for 8+ years": 1,
-  "asks for 7+ years": 1
+  "asks for 8+ years": 1
  },
  "sources": [
   {
@@ -1195,14 +1174,6 @@
    "ats": "workable:cequens"
   },
   {
-   "name": "Lucidya",
-   "kind": "company",
-   "ok": true,
-   "fetched": 50,
-   "kept": 0,
-   "ats": "workable:lucidya"
-  },
-  {
    "name": "remoteok",
    "kind": "board",
    "ok": true,
@@ -1218,14 +1189,6 @@
    "ats": "greenhouse:careem"
   },
   {
-   "name": "Tamara",
-   "kind": "company",
-   "ok": true,
-   "fetched": 47,
-   "kept": 0,
-   "ats": "greenhouse:tamara"
-  },
-  {
    "name": "Brimore",
    "kind": "company",
    "ok": true,
@@ -1234,10 +1197,26 @@
    "ats": "smartrecruiters:brimore"
   },
   {
+   "name": "Tamara",
+   "kind": "company",
+   "ok": true,
+   "fetched": 47,
+   "kept": 0,
+   "ats": "greenhouse:tamara"
+  },
+  {
+   "name": "Lucidya",
+   "kind": "company",
+   "ok": true,
+   "fetched": 50,
+   "kept": 0,
+   "ats": "workable:lucidya"
+  },
+  {
    "name": "arbeitnow",
    "kind": "board",
    "ok": true,
-   "fetched": 2283,
+   "fetched": 2218,
    "kept": 0
   },
   {
@@ -1272,6 +1251,13 @@
    "kept": 0
   },
   {
+   "name": "himalayas",
+   "kind": "board",
+   "ok": true,
+   "fetched": 113,
+   "kept": 0
+  },
+  {
    "name": "N26",
    "kind": "company",
    "ok": true,
@@ -1283,7 +1269,7 @@
    "name": "Adyen",
    "kind": "company",
    "ok": true,
-   "fetched": 193,
+   "fetched": 194,
    "kept": 0,
    "ats": "greenhouse:adyen"
   },
@@ -1302,13 +1288,6 @@
    "fetched": 331,
    "kept": 0,
    "ats": "greenhouse:hellofresh"
-  },
-  {
-   "name": "himalayas",
-   "kind": "board",
-   "ok": true,
-   "fetched": 113,
-   "kept": 0
   },
   {
    "name": "Delivery Hero",
@@ -1330,7 +1309,7 @@
    "name": "GetYourGuide",
    "kind": "company",
    "ok": true,
-   "fetched": 75,
+   "fetched": 76,
    "kept": 0,
    "ats": "ashby:getyourguide"
   },
@@ -1343,14 +1322,6 @@
    "ats": "greenhouse:celonis"
   },
   {
-   "name": "SumUp",
-   "kind": "company",
-   "ok": true,
-   "fetched": 312,
-   "kept": 0,
-   "ats": "greenhouse:sumup"
-  },
-  {
    "name": "Personio",
    "kind": "company",
    "ok": true,
@@ -1359,10 +1330,18 @@
    "ats": "recruitee:personio"
   },
   {
+   "name": "SumUp",
+   "kind": "company",
+   "ok": true,
+   "fetched": 312,
+   "kept": 0,
+   "ats": "greenhouse:sumup"
+  },
+  {
    "name": "Mollie",
    "kind": "company",
    "ok": true,
-   "fetched": 39,
+   "fetched": 38,
    "kept": 0,
    "ats": "ashby:mollie"
   },
@@ -1386,7 +1365,7 @@
    "name": "GitLab",
    "kind": "company",
    "ok": true,
-   "fetched": 245,
+   "fetched": 246,
    "kept": 0,
    "ats": "greenhouse:gitlab"
   },
@@ -1415,36 +1394,12 @@
    "error": "not found (no public job board found for slugs ['tabby'])"
   },
   {
-   "name": "Property Finder",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['propertyfinder'])"
-  },
-  {
    "name": "Kitopi",
    "kind": "company",
    "ok": false,
    "fetched": 0,
    "kept": 0,
    "error": "not found (no public job board found for slugs ['kitopi'])"
-  },
-  {
-   "name": "Anghami",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['anghami'])"
-  },
-  {
-   "name": "Trade Republic",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['traderepublic'])"
   },
   {
    "name": "Bayzat",
@@ -1455,12 +1410,44 @@
    "error": "not found (no public job board found for slugs ['bayzat'])"
   },
   {
+   "name": "Trade Republic",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['traderepublic'])"
+  },
+  {
+   "name": "Anghami",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['anghami'])"
+  },
+  {
+   "name": "Property Finder",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['propertyfinder'])"
+  },
+  {
    "name": "workable",
    "kind": "board",
    "ok": false,
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jobs.workable.com/api/v1/jobs?query=systems+engineer&location=Egypt"
+  },
+  {
+   "name": "Deriv",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['deriv'])"
   },
   {
    "name": "Noon",
@@ -1477,14 +1464,6 @@
    "fetched": 0,
    "kept": 0,
    "error": "not found (no public job board found for slugs ['klarna'])"
-  },
-  {
-   "name": "Deriv",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['deriv'])"
   },
   {
    "name": "Taxfix",

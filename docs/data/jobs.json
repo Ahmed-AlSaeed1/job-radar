@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T11:26+00:00",
- "today": "2026-12-25",
+ "generated_at": "2026-12-26T10:53+00:00",
+ "today": "2026-12-26",
  "demo": false,
  "first_run": false,
  "profile": {
@@ -93,98 +93,33 @@
  },
  "jobs": [
   {
-   "id": "f8b58b13259b",
-   "title": "System Engineer",
-   "company": "Northwave Cyber Security",
-   "location": "Utrecht, Utrecht, Netherlands",
-   "region": "europe",
-   "remote": false,
-   "role": "sysadmin",
-   "url": "https://www.arbeitnow.nl/jobs/companies/northwave-cyber-security/system-engineer-utrecht-291495",
+   "id": "5c670d2b6712",
+   "title": "DevOps Engineer W/M (remote) 🇪🇺",
+   "company": "Pennylane SAS",
+   "location": "Remote",
+   "region": "remote",
+   "remote": true,
+   "role": "devops",
+   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332",
    "source": "Arbeitnow",
    "posted_at": "2026-12-25",
-   "score": 90,
+   "score": 60,
    "matched": [
-    "linux",
-    "networking",
-    "firewalls"
-   ],
-   "partial": [
-    "azure"
-   ],
-   "missing": [],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-25",
-   "is_new": true
-  },
-  {
-   "id": "227d0b523988",
-   "title": "IT Operations",
-   "company": "Prior Labs",
-   "location": "Berlin",
-   "region": "europe",
-   "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.com/jobs/companies/prior-labs/it-operations-berlin-35910",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24",
-   "score": 80,
-   "matched": [
-    "networking"
-   ],
-   "partial": [
-    "git"
-   ],
-   "missing": [],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-25",
-   "is_new": true
-  },
-  {
-   "id": "2499b46e176d",
-   "title": "System Engineer (f/m/d)",
-   "company": "Spread Group",
-   "location": "Leipzig, Sachsen, Germany",
-   "region": "europe",
-   "remote": false,
-   "role": "sysadmin",
-   "url": "https://www.arbeitnow.com/jobs/companies/spread-group/system-engineer-leipzig-444121",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24",
-   "score": 68,
-   "matched": [
-    "linux",
-    "virtualization",
+    "aws",
     "prometheus",
-    "grafana",
-    "haproxy",
-    "networking",
-    "firewalls",
-    "backup_dr"
+    "grafana"
    ],
    "partial": [
-    "docker",
-    "kubernetes",
-    "terraform",
-    "ansible",
-    "git",
-    "storage"
+    "incident"
    ],
    "missing": [
-    "puppet",
-    "hyperv",
-    "vault"
+    "datadog",
+    "splunk"
    ],
    "years": null,
-   "visa": "unknown",
-   "langs_nice": [
-    "German"
-   ],
-   "first_seen": "2026-12-25",
+   "visa": null,
+   "langs_nice": [],
+   "first_seen": "2026-12-26",
    "is_new": true
   },
   {
@@ -212,6 +147,58 @@
     "Portuguese"
    ],
    "first_seen": "2026-11-10",
+   "is_new": false
+  },
+  {
+   "id": "f8b58b13259b",
+   "title": "System Engineer",
+   "company": "Northwave Cyber Security",
+   "location": "Utrecht, Utrecht, Netherlands",
+   "region": "europe",
+   "remote": false,
+   "role": "sysadmin",
+   "url": "https://www.arbeitnow.nl/jobs/companies/northwave-cyber-security/system-engineer-utrecht-291495",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-25",
+   "score": 90,
+   "matched": [
+    "linux",
+    "networking",
+    "firewalls"
+   ],
+   "partial": [
+    "azure"
+   ],
+   "missing": [],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-25",
+   "is_new": false
+  },
+  {
+   "id": "227d0b523988",
+   "title": "IT Operations",
+   "company": "Prior Labs",
+   "location": "Berlin",
+   "region": "europe",
+   "remote": false,
+   "role": "infra",
+   "url": "https://www.arbeitnow.com/jobs/companies/prior-labs/it-operations-berlin-35910",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-24",
+   "score": 80,
+   "matched": [
+    "networking"
+   ],
+   "partial": [
+    "git"
+   ],
+   "missing": [],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-25",
    "is_new": false
   },
   {
@@ -309,6 +296,49 @@
    "visa": "unknown",
    "langs_nice": [],
    "first_seen": "2026-12-23",
+   "is_new": false
+  },
+  {
+   "id": "2499b46e176d",
+   "title": "System Engineer (f/m/d)",
+   "company": "Spread Group",
+   "location": "Leipzig, Sachsen, Germany",
+   "region": "europe",
+   "remote": false,
+   "role": "sysadmin",
+   "url": "https://www.arbeitnow.com/jobs/companies/spread-group/system-engineer-leipzig-444121",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-24",
+   "score": 68,
+   "matched": [
+    "linux",
+    "virtualization",
+    "prometheus",
+    "grafana",
+    "haproxy",
+    "networking",
+    "firewalls",
+    "backup_dr"
+   ],
+   "partial": [
+    "docker",
+    "kubernetes",
+    "terraform",
+    "ansible",
+    "git",
+    "storage"
+   ],
+   "missing": [
+    "puppet",
+    "hyperv",
+    "vault"
+   ],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [
+    "German"
+   ],
+   "first_seen": "2026-12-25",
    "is_new": false
   },
   {
@@ -525,30 +555,6 @@
    "is_new": false
   },
   {
-   "id": "1d3f828fd190",
-   "title": "1270 | DevSecOps Engineer (English and French)",
-   "company": "Intetics 2",
-   "location": "France",
-   "region": "europe",
-   "remote": true,
-   "role": "devops",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-1270-devsecops-engineer-english-and-french-france-189347",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-22",
-   "score": 60,
-   "matched": [],
-   "partial": [
-    "cicd",
-    "devsecops"
-   ],
-   "missing": [],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-22",
-   "is_new": false
-  },
-  {
    "id": "1201a834b3f2",
    "title": "DevOps Engineer",
    "company": "G2i Inc.",
@@ -668,37 +674,6 @@
    "visa": null,
    "langs_nice": [],
    "first_seen": "2026-11-10",
-   "is_new": false
-  },
-  {
-   "id": "e01102ce34f5",
-   "title": "Cloud QA Engineer",
-   "company": "Clickhouse",
-   "location": "The Netherlands",
-   "region": "europe",
-   "remote": false,
-   "role": "cloud",
-   "url": "https://www.arbeitnow.nl/jobs/companies/clickhouse/cloud-qa-engineer-amsterdam-421894",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-19",
-   "score": 54,
-   "matched": [
-    "aws",
-    "backup_dr"
-   ],
-   "partial": [
-    "azure",
-    "kubernetes",
-    "python"
-   ],
-   "missing": [
-    "gcp",
-    "golang"
-   ],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-19",
    "is_new": false
   },
   {
@@ -982,34 +957,13 @@
    "langs_nice": [],
    "first_seen": "2026-12-23",
    "is_new": false
-  },
-  {
-   "id": "b09fd8d4c3c6",
-   "title": "Reliability Engineer",
-   "company": "Wingtra 2",
-   "location": "Zürich",
-   "region": "europe",
-   "remote": false,
-   "role": "devops",
-   "url": "https://www.arbeitnow.ch/jobs/companies/wingtra-2/reliability-engineer-zurich-241832",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-19",
-   "score": null,
-   "matched": [],
-   "partial": [],
-   "missing": [],
-   "years": 4,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-19",
-   "is_new": false
   }
  ],
  "gaps": {
   "missing": [
    [
     "golang",
-    8
+    7
    ],
    [
     "vault",
@@ -1024,15 +978,19 @@
     4
    ],
    [
-    "gcp",
-    4
-   ],
-   [
     "elk",
     3
    ],
    [
+    "gcp",
+    3
+   ],
+   [
     "gitlab_ci",
+    2
+   ],
+   [
+    "datadog",
     2
    ],
    [
@@ -1042,6 +1000,10 @@
    [
     "helm",
     2
+   ],
+   [
+    "splunk",
+    1
    ],
    [
     "puppet",
@@ -1056,30 +1018,22 @@
     1
    ],
    [
-    "datadog",
-    1
-   ],
-   [
     "cisco",
-    1
-   ],
-   [
-    "powershell",
     1
    ]
   ],
   "partial": [
    [
     "kubernetes",
-    16
+    15
    ],
    [
     "cicd",
-    14
+    13
    ],
    [
     "python",
-    14
+    13
    ],
    [
     "docker",
@@ -1095,34 +1049,34 @@
    ],
    [
     "azure",
-    7
+    6
    ],
    [
     "github_actions",
     5
    ],
    [
-    "jenkins",
-    3
+    "incident",
+    4
    ],
    [
-    "ansible",
+    "jenkins",
     3
    ]
   ]
  },
  "dropped": {
-  "title not a target role": 5258,
-  "senior/lead title": 164,
+  "title not a target role": 5181,
+  "senior/lead title": 174,
   "posted more than 30 days ago": 59,
-  "location outside Egypt / Gulf / Europe": 16,
+  "location outside Egypt / Gulf / Europe": 15,
+  "not enough infra keywords": 12,
   "remote but limited to another country": 7,
-  "not enough infra keywords": 7,
-  "requires German": 5,
-  "ad is not written in English": 5,
+  "ad is not written in English": 6,
+  "requires German": 4,
   "asks for 7+ years": 2,
-  "asks for 5+ years": 2,
   "asks for 10+ years": 1,
+  "asks for 5+ years": 1,
   "asks for 8+ years": 1
  },
  "sources": [
@@ -1162,7 +1116,7 @@
    "name": "remotive",
    "kind": "board",
    "ok": true,
-   "fetched": 24,
+   "fetched": 22,
    "kept": 0
   },
   {
@@ -1174,11 +1128,12 @@
    "ats": "workable:cequens"
   },
   {
-   "name": "remoteok",
-   "kind": "board",
+   "name": "Lucidya",
+   "kind": "company",
    "ok": true,
-   "fetched": 100,
-   "kept": 0
+   "fetched": 50,
+   "kept": 0,
+   "ats": "workable:lucidya"
   },
   {
    "name": "Careem",
@@ -1189,14 +1144,6 @@
    "ats": "greenhouse:careem"
   },
   {
-   "name": "Brimore",
-   "kind": "company",
-   "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "ats": "smartrecruiters:brimore"
-  },
-  {
    "name": "Tamara",
    "kind": "company",
    "ok": true,
@@ -1205,18 +1152,25 @@
    "ats": "greenhouse:tamara"
   },
   {
-   "name": "Lucidya",
+   "name": "Brimore",
    "kind": "company",
    "ok": true,
-   "fetched": 50,
+   "fetched": 0,
    "kept": 0,
-   "ats": "workable:lucidya"
+   "ats": "smartrecruiters:brimore"
+  },
+  {
+   "name": "remoteok",
+   "kind": "board",
+   "ok": true,
+   "fetched": 100,
+   "kept": 0
   },
   {
    "name": "arbeitnow",
    "kind": "board",
    "ok": true,
-   "fetched": 2218,
+   "fetched": 2156,
    "kept": 0
   },
   {
@@ -1251,19 +1205,20 @@
    "kept": 0
   },
   {
-   "name": "himalayas",
-   "kind": "board",
-   "ok": true,
-   "fetched": 113,
-   "kept": 0
-  },
-  {
    "name": "N26",
    "kind": "company",
    "ok": true,
    "fetched": 17,
    "kept": 0,
    "ats": "greenhouse:n26"
+  },
+  {
+   "name": "Wolt",
+   "kind": "company",
+   "ok": true,
+   "fetched": 190,
+   "kept": 0,
+   "ats": "greenhouse:wolt"
   },
   {
    "name": "Adyen",
@@ -1274,12 +1229,11 @@
    "ats": "greenhouse:adyen"
   },
   {
-   "name": "Wolt",
-   "kind": "company",
+   "name": "himalayas",
+   "kind": "board",
    "ok": true,
-   "fetched": 190,
-   "kept": 0,
-   "ats": "greenhouse:wolt"
+   "fetched": 112,
+   "kept": 0
   },
   {
    "name": "HelloFresh",
@@ -1298,20 +1252,20 @@
    "ats": "smartrecruiters:DeliveryHero"
   },
   {
-   "name": "Spotify",
-   "kind": "company",
-   "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "ats": "lever:spotify"
-  },
-  {
    "name": "GetYourGuide",
    "kind": "company",
    "ok": true,
    "fetched": 76,
    "kept": 0,
    "ats": "ashby:getyourguide"
+  },
+  {
+   "name": "Spotify",
+   "kind": "company",
+   "ok": true,
+   "fetched": 0,
+   "kept": 0,
+   "ats": "lever:spotify"
   },
   {
    "name": "Celonis",
@@ -1330,14 +1284,6 @@
    "ats": "recruitee:personio"
   },
   {
-   "name": "SumUp",
-   "kind": "company",
-   "ok": true,
-   "fetched": 312,
-   "kept": 0,
-   "ats": "greenhouse:sumup"
-  },
-  {
    "name": "Mollie",
    "kind": "company",
    "ok": true,
@@ -1352,6 +1298,14 @@
    "fetched": 12,
    "kept": 0,
    "ats": "greenhouse:contentful"
+  },
+  {
+   "name": "SumUp",
+   "kind": "company",
+   "ok": true,
+   "fetched": 311,
+   "kept": 0,
+   "ats": "greenhouse:sumup"
   },
   {
    "name": "Grafana Labs",
@@ -1394,12 +1348,28 @@
    "error": "not found (no public job board found for slugs ['tabby'])"
   },
   {
+   "name": "Property Finder",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['propertyfinder'])"
+  },
+  {
    "name": "Kitopi",
    "kind": "company",
    "ok": false,
    "fetched": 0,
    "kept": 0,
    "error": "not found (no public job board found for slugs ['kitopi'])"
+  },
+  {
+   "name": "Anghami",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['anghami'])"
   },
   {
    "name": "Bayzat",
@@ -1416,22 +1386,6 @@
    "fetched": 0,
    "kept": 0,
    "error": "not found (no public job board found for slugs ['traderepublic'])"
-  },
-  {
-   "name": "Anghami",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['anghami'])"
-  },
-  {
-   "name": "Property Finder",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['propertyfinder'])"
   },
   {
    "name": "workable",
@@ -1458,14 +1412,6 @@
    "error": "not found (no public job board found for slugs ['noon', 'nooncom'])"
   },
   {
-   "name": "Klarna",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['klarna'])"
-  },
-  {
    "name": "Taxfix",
    "kind": "company",
    "ok": false,
@@ -1480,6 +1426,14 @@
    "fetched": 0,
    "kept": 0,
    "error": "not found (no public job board found for slugs ['deel'])"
+  },
+  {
+   "name": "Klarna",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['klarna'])"
   },
   {
    "name": "Bolt",

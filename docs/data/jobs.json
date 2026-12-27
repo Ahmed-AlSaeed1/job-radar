@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T10:53+00:00",
- "today": "2026-12-26",
+ "generated_at": "2026-12-27T11:02+00:00",
+ "today": "2026-12-27",
  "demo": false,
  "first_run": false,
  "profile": {
@@ -93,33 +93,68 @@
  },
  "jobs": [
   {
-   "id": "5c670d2b6712",
-   "title": "DevOps Engineer W/M (remote) 🇪🇺",
-   "company": "Pennylane SAS",
-   "location": "Remote",
+   "id": "f391a6788f8a",
+   "title": "DevOps Engineer",
+   "company": "Everything",
+   "location": "Remote Worldwide",
    "region": "remote",
    "remote": true,
    "role": "devops",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-25",
+   "url": "https://himalayas.app/companies/everything/jobs/devops-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted_at": "2026-12-26",
    "score": 60,
-   "matched": [
-    "aws",
-    "prometheus",
-    "grafana"
-   ],
+   "matched": [],
    "partial": [
+    "cicd",
     "incident"
    ],
-   "missing": [
-    "datadog",
-    "splunk"
-   ],
+   "missing": [],
    "years": null,
    "visa": null,
    "langs_nice": [],
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-27",
+   "is_new": true
+  },
+  {
+   "id": "43c087ae9909",
+   "title": "Software Engineer (Infrastructure)",
+   "company": "Thought Machine",
+   "location": "United Kingdom, London",
+   "region": "europe",
+   "remote": false,
+   "role": "infra",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/thought-machine/software-engineer-infrastructure-london-15885",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-26",
+   "score": 52,
+   "matched": [
+    "aws",
+    "prometheus",
+    "grafana",
+    "backup_dr"
+   ],
+   "partial": [
+    "azure",
+    "docker",
+    "kubernetes",
+    "cicd",
+    "jenkins",
+    "github_actions",
+    "git",
+    "python"
+   ],
+   "missing": [
+    "gcp",
+    "golang",
+    "postgresql",
+    "kafka",
+    "vault"
+   ],
+   "years": 3,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-27",
    "is_new": true
   },
   {
@@ -403,35 +438,6 @@
    "is_new": false
   },
   {
-   "id": "24cad16c3738",
-   "title": "Site Reliability Engineer - GPU Cluster Qualification & Performance",
-   "company": "Nebius",
-   "location": "Amsterdam",
-   "region": "europe",
-   "remote": false,
-   "role": "devops",
-   "url": "https://www.arbeitnow.nl/jobs/companies/nebius/site-reliability-engineer-gpu-cluster-qualification-performance-amsterdam-312386",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-20",
-   "score": 64,
-   "matched": [
-    "linux",
-    "networking"
-   ],
-   "partial": [
-    "ansible",
-    "python"
-   ],
-   "missing": [
-    "golang"
-   ],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-20",
-   "is_new": false
-  },
-  {
    "id": "4df60cb8970b",
    "title": "Site Reliability Engineer - Core platform (f/m/d)",
    "company": "Exoscale",
@@ -528,6 +534,36 @@
    "visa": null,
    "langs_nice": [],
    "first_seen": "2026-12-24",
+   "is_new": false
+  },
+  {
+   "id": "5c670d2b6712",
+   "title": "DevOps Engineer W/M (remote) 🇪🇺",
+   "company": "Pennylane SAS",
+   "location": "Remote",
+   "region": "remote",
+   "remote": true,
+   "role": "devops",
+   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-25",
+   "score": 60,
+   "matched": [
+    "aws",
+    "prometheus",
+    "grafana"
+   ],
+   "partial": [
+    "incident"
+   ],
+   "missing": [
+    "datadog",
+    "splunk"
+   ],
+   "years": null,
+   "visa": null,
+   "langs_nice": [],
+   "first_seen": "2026-12-26",
    "is_new": false
   },
   {
@@ -850,34 +886,6 @@
    "is_new": false
   },
   {
-   "id": "8e2c09a142db",
-   "title": "Platform Engineer",
-   "company": "TensorPass",
-   "location": "Remote Worldwide",
-   "region": "remote",
-   "remote": true,
-   "role": "devops",
-   "url": "https://himalayas.app/companies/tensorpass/jobs/platform-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted_at": "2026-12-09",
-   "score": 40,
-   "matched": [
-    "linux"
-   ],
-   "partial": [
-    "docker"
-   ],
-   "missing": [
-    "postgresql",
-    "vault"
-   ],
-   "years": null,
-   "visa": null,
-   "langs_nice": [],
-   "first_seen": "2026-12-12",
-   "is_new": false
-  },
-  {
    "id": "41c220d3caaa",
    "title": "IT Administrator",
    "company": "Stream",
@@ -974,15 +982,15 @@
     4
    ],
    [
+    "gcp",
+    4
+   ],
+   [
     "cloudformation",
     4
    ],
    [
     "elk",
-    3
-   ],
-   [
-    "gcp",
     3
    ],
    [
@@ -1002,6 +1010,14 @@
     2
    ],
    [
+    "postgresql",
+    1
+   ],
+   [
+    "kafka",
+    1
+   ],
+   [
     "splunk",
     1
    ],
@@ -1012,35 +1028,27 @@
    [
     "hyperv",
     1
-   ],
-   [
-    "openshift",
-    1
-   ],
-   [
-    "cisco",
-    1
    ]
   ],
   "partial": [
    [
     "kubernetes",
-    15
+    16
    ],
    [
     "cicd",
-    13
+    15
    ],
    [
     "python",
     13
    ],
    [
-    "docker",
-    11
+    "git",
+    12
    ],
    [
-    "git",
+    "docker",
     11
    ],
    [
@@ -1049,33 +1057,33 @@
    ],
    [
     "azure",
-    6
+    7
    ],
    [
     "github_actions",
-    5
+    6
    ],
    [
     "incident",
-    4
+    5
    ],
    [
     "jenkins",
-    3
+    4
    ]
   ]
  },
  "dropped": {
-  "title not a target role": 5181,
-  "senior/lead title": 174,
+  "title not a target role": 5185,
+  "senior/lead title": 170,
   "posted more than 30 days ago": 59,
   "location outside Egypt / Gulf / Europe": 15,
-  "not enough infra keywords": 12,
+  "not enough infra keywords": 11,
   "remote but limited to another country": 7,
-  "ad is not written in English": 6,
+  "ad is not written in English": 7,
   "requires German": 4,
   "asks for 7+ years": 2,
-  "asks for 10+ years": 1,
+  "duplicate": 1,
   "asks for 5+ years": 1,
   "asks for 8+ years": 1
  },
@@ -1170,7 +1178,7 @@
    "name": "arbeitnow",
    "kind": "board",
    "ok": true,
-   "fetched": 2156,
+   "fetched": 2157,
    "kept": 0
   },
   {
@@ -1213,27 +1221,20 @@
    "ats": "greenhouse:n26"
   },
   {
+   "name": "Adyen",
+   "kind": "company",
+   "ok": true,
+   "fetched": 193,
+   "kept": 0,
+   "ats": "greenhouse:adyen"
+  },
+  {
    "name": "Wolt",
    "kind": "company",
    "ok": true,
    "fetched": 190,
    "kept": 0,
    "ats": "greenhouse:wolt"
-  },
-  {
-   "name": "Adyen",
-   "kind": "company",
-   "ok": true,
-   "fetched": 194,
-   "kept": 0,
-   "ats": "greenhouse:adyen"
-  },
-  {
-   "name": "himalayas",
-   "kind": "board",
-   "ok": true,
-   "fetched": 112,
-   "kept": 0
   },
   {
    "name": "HelloFresh",
@@ -1244,12 +1245,11 @@
    "ats": "greenhouse:hellofresh"
   },
   {
-   "name": "Delivery Hero",
-   "kind": "company",
+   "name": "himalayas",
+   "kind": "board",
    "ok": true,
-   "fetched": 1,
-   "kept": 0,
-   "ats": "smartrecruiters:DeliveryHero"
+   "fetched": 112,
+   "kept": 0
   },
   {
    "name": "GetYourGuide",
@@ -1258,14 +1258,6 @@
    "fetched": 76,
    "kept": 0,
    "ats": "ashby:getyourguide"
-  },
-  {
-   "name": "Spotify",
-   "kind": "company",
-   "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "ats": "lever:spotify"
   },
   {
    "name": "Celonis",
@@ -1284,6 +1276,22 @@
    "ats": "recruitee:personio"
   },
   {
+   "name": "SumUp",
+   "kind": "company",
+   "ok": true,
+   "fetched": 311,
+   "kept": 0,
+   "ats": "greenhouse:sumup"
+  },
+  {
+   "name": "Delivery Hero",
+   "kind": "company",
+   "ok": true,
+   "fetched": 1,
+   "kept": 0,
+   "ats": "smartrecruiters:DeliveryHero"
+  },
+  {
    "name": "Mollie",
    "kind": "company",
    "ok": true,
@@ -1298,14 +1306,6 @@
    "fetched": 12,
    "kept": 0,
    "ats": "greenhouse:contentful"
-  },
-  {
-   "name": "SumUp",
-   "kind": "company",
-   "ok": true,
-   "fetched": 311,
-   "kept": 0,
-   "ats": "greenhouse:sumup"
   },
   {
    "name": "Grafana Labs",
@@ -1332,6 +1332,14 @@
    "ats": "greenhouse:elastic"
   },
   {
+   "name": "Spotify",
+   "kind": "company",
+   "ok": true,
+   "fetched": 0,
+   "kept": 0,
+   "ats": "lever:spotify"
+  },
+  {
    "name": "Robusta",
    "kind": "company",
    "ok": false,
@@ -1348,20 +1356,20 @@
    "error": "not found (no public job board found for slugs ['tabby'])"
   },
   {
-   "name": "Property Finder",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['propertyfinder'])"
-  },
-  {
    "name": "Kitopi",
    "kind": "company",
    "ok": false,
    "fetched": 0,
    "kept": 0,
    "error": "not found (no public job board found for slugs ['kitopi'])"
+  },
+  {
+   "name": "Property Finder",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['propertyfinder'])"
   },
   {
    "name": "Anghami",
@@ -1412,6 +1420,14 @@
    "error": "not found (no public job board found for slugs ['noon', 'nooncom'])"
   },
   {
+   "name": "Klarna",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['klarna'])"
+  },
+  {
    "name": "Taxfix",
    "kind": "company",
    "ok": false,
@@ -1426,14 +1442,6 @@
    "fetched": 0,
    "kept": 0,
    "error": "not found (no public job board found for slugs ['deel'])"
-  },
-  {
-   "name": "Klarna",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['klarna'])"
   },
   {
    "name": "Bolt",

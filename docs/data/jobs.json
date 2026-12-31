@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T11:43+00:00",
- "today": "2026-12-30",
+ "generated_at": "2026-12-31T12:05+00:00",
+ "today": "2026-12-31",
  "demo": false,
  "first_run": false,
  "profile": {
@@ -93,36 +93,148 @@
  },
  "jobs": [
   {
-   "id": "f0a6d74619c0",
-   "title": "Data Platform Engineer (Mid-Level)",
-   "company": "sumup",
-   "location": "Berlin",
+   "id": "f063c9eefa4c",
+   "title": "Platform Engineer",
+   "company": "Faculty",
+   "location": "London",
    "region": "europe",
    "remote": false,
    "role": "devops",
-   "url": "https://www.arbeitnow.com/jobs/companies/sumup/data-platform-engineer-mid-level-berlin-329247",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/platform-engineer-london-59809",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-29",
-   "score": 36,
+   "posted_at": "2026-12-30",
+   "score": 62,
+   "matched": [
+    "aws",
+    "networking"
+   ],
+   "partial": [
+    "azure",
+    "docker",
+    "kubernetes",
+    "terraform",
+    "cicd"
+   ],
+   "missing": [
+    "argocd"
+   ],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-31",
+   "is_new": true
+  },
+  {
+   "id": "d6983d452d8d",
+   "title": "Dev Ops Engineer",
+   "company": "Smarkets",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "role": "devops",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/smarkets/dev-ops-engineer-london-84894",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-30",
+   "score": 56,
+   "matched": [
+    "aws",
+    "bash",
+    "linux",
+    "prometheus",
+    "grafana",
+    "redis"
+   ],
+   "partial": [
+    "kubernetes",
+    "terraform",
+    "cicd",
+    "jenkins",
+    "python",
+    "incident"
+   ],
+   "missing": [
+    "gitlab_ci",
+    "argocd",
+    "elk",
+    "postgresql",
+    "kafka"
+   ],
+   "years": 2,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-31",
+   "is_new": true
+  },
+  {
+   "id": "e2cc4df6b9a0",
+   "title": "Site Reliability Engineer- Data Platform  (W/M/X)",
+   "company": "Veepee",
+   "location": "Paris",
+   "region": "europe",
+   "remote": false,
+   "role": "devops",
+   "url": "https://www.arbeitnow.fr/jobs/companies/veepee/site-reliability-engineer-data-platform-paris-380009",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-31",
+   "score": 51,
+   "matched": [
+    "linux",
+    "prometheus",
+    "grafana",
+    "apache",
+    "networking"
+   ],
+   "partial": [
+    "kubernetes",
+    "terraform",
+    "cicd",
+    "git",
+    "python",
+    "incident",
+    "storage"
+   ],
+   "missing": [
+    "gcp",
+    "gitlab_ci",
+    "argocd",
+    "golang",
+    "postgresql",
+    "kafka"
+   ],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2026-12-31",
+   "is_new": true
+  },
+  {
+   "id": "67ed7a76835a",
+   "title": "Infrastructure / Platform Engineer (London)",
+   "company": "Neuphonic",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "role": "devops",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/neuphonic/infrastructure-platform-engineer-london-273458",
+   "source": "Arbeitnow UK",
+   "posted_at": "2026-12-27",
+   "score": 51,
    "matched": [],
    "partial": [
     "docker",
     "kubernetes",
     "terraform",
     "cicd",
-    "git",
-    "python"
+    "python",
+    "incident"
    ],
    "missing": [
-    "gcp",
-    "helm",
-    "golang",
-    "kafka"
+    "gcp"
    ],
-   "years": 4,
+   "years": 1,
    "visa": "unknown",
    "langs_nice": [],
-   "first_seen": "2026-12-30",
+   "first_seen": "2026-12-31",
    "is_new": true
   },
   {
@@ -171,31 +283,6 @@
    ],
    "partial": [
     "azure"
-   ],
-   "missing": [],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-25",
-   "is_new": false
-  },
-  {
-   "id": "227d0b523988",
-   "title": "IT Operations",
-   "company": "Prior Labs",
-   "location": "Berlin",
-   "region": "europe",
-   "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.com/jobs/companies/prior-labs/it-operations-berlin-35910",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24",
-   "score": 80,
-   "matched": [
-    "networking"
-   ],
-   "partial": [
-    "git"
    ],
    "missing": [],
    "years": null,
@@ -305,49 +392,6 @@
    "visa": null,
    "langs_nice": [],
    "first_seen": "2026-11-10",
-   "is_new": false
-  },
-  {
-   "id": "2499b46e176d",
-   "title": "System Engineer (f/m/d)",
-   "company": "Spread Group",
-   "location": "Leipzig, Sachsen, Germany",
-   "region": "europe",
-   "remote": false,
-   "role": "sysadmin",
-   "url": "https://www.arbeitnow.com/jobs/companies/spread-group/system-engineer-leipzig-444121",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-24",
-   "score": 68,
-   "matched": [
-    "linux",
-    "virtualization",
-    "prometheus",
-    "grafana",
-    "haproxy",
-    "networking",
-    "firewalls",
-    "backup_dr"
-   ],
-   "partial": [
-    "docker",
-    "kubernetes",
-    "terraform",
-    "ansible",
-    "git",
-    "storage"
-   ],
-   "missing": [
-    "puppet",
-    "hyperv",
-    "vault"
-   ],
-   "years": null,
-   "visa": "unknown",
-   "langs_nice": [
-    "German"
-   ],
-   "first_seen": "2026-12-25",
    "is_new": false
   },
   {
@@ -799,112 +843,36 @@
    "is_new": false
   },
   {
-   "id": "43c087ae9909",
-   "title": "Software Engineer (Infrastructure)",
-   "company": "Thought Machine",
-   "location": "United Kingdom, London",
-   "region": "europe",
-   "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/thought-machine/software-engineer-infrastructure-london-15885",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-26",
-   "score": 52,
-   "matched": [
-    "aws",
-    "prometheus",
-    "grafana",
-    "backup_dr"
-   ],
-   "partial": [
-    "azure",
-    "docker",
-    "kubernetes",
-    "cicd",
-    "jenkins",
-    "github_actions",
-    "git",
-    "python"
-   ],
-   "missing": [
-    "gcp",
-    "golang",
-    "postgresql",
-    "kafka",
-    "vault"
-   ],
-   "years": 3,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-27",
-   "is_new": false
-  },
-  {
-   "id": "dd7cbe295c34",
-   "title": "Infrastructure / Platform Engineer (London)",
-   "company": "Neuphonic",
-   "location": "London",
+   "id": "f0a6d74619c0",
+   "title": "Data Platform Engineer (Mid-Level)",
+   "company": "sumup",
+   "location": "Berlin",
    "region": "europe",
    "remote": false,
    "role": "devops",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/neuphonic/infrastructure-platform-engineer-london-273458",
+   "url": "https://www.arbeitnow.com/jobs/companies/sumup/data-platform-engineer-mid-level-berlin-329247",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-27",
-   "score": 51,
+   "posted_at": "2026-12-29",
+   "score": 36,
    "matched": [],
    "partial": [
     "docker",
     "kubernetes",
     "terraform",
     "cicd",
-    "python",
-    "incident"
-   ],
-   "missing": [
-    "gcp"
-   ],
-   "years": 1,
-   "visa": "unknown",
-   "langs_nice": [],
-   "first_seen": "2026-12-28",
-   "is_new": false
-  },
-  {
-   "id": "4376b6d52638",
-   "title": "DevSecOps Engineer",
-   "company": "Bjak",
-   "location": "Remote Worldwide",
-   "region": "remote",
-   "remote": true,
-   "role": "devops",
-   "url": "https://himalayas.app/companies/bjak/jobs/devsecops-engineer-6522852231?utm_source=api",
-   "source": "Himalayas",
-   "posted_at": "2026-11-30",
-   "score": 49,
-   "matched": [
-    "aws",
-    "bash"
-   ],
-   "partial": [
-    "docker",
-    "kubernetes",
-    "cicd",
-    "jenkins",
-    "github_actions",
     "git",
-    "python",
-    "devsecops"
+    "python"
    ],
    "missing": [
     "gcp",
-    "gitlab_ci",
+    "helm",
     "golang",
-    "vault"
+    "kafka"
    ],
-   "years": null,
-   "visa": null,
+   "years": 4,
+   "visa": "unknown",
    "langs_nice": [],
-   "first_seen": "2026-11-30",
+   "first_seen": "2026-12-30",
    "is_new": false
   },
   {
@@ -939,26 +907,26 @@
   "missing": [
    [
     "gcp",
-    8
+    7
    ],
    [
     "golang",
-    8
-   ],
-   [
-    "vault",
-    4
-   ],
-   [
-    "helm",
-    3
-   ],
-   [
-    "elk",
-    3
+    7
    ],
    [
     "argocd",
+    6
+   ],
+   [
+    "elk",
+    4
+   ],
+   [
+    "kafka",
+    3
+   ],
+   [
+    "helm",
     3
    ],
    [
@@ -966,7 +934,11 @@
     3
    ],
    [
-    "kafka",
+    "gitlab_ci",
+    2
+   ],
+   [
+    "postgresql",
     2
    ],
    [
@@ -986,15 +958,11 @@
     1
    ],
    [
-    "puppet",
+    "vault",
     1
    ],
    [
-    "hyperv",
-    1
-   ],
-   [
-    "postgresql",
+    "istio",
     1
    ]
   ],
@@ -1005,54 +973,55 @@
    ],
    [
     "cicd",
-    16
-   ],
-   [
-    "git",
-    14
-   ],
-   [
-    "docker",
-    13
+    17
    ],
    [
     "terraform",
-    13
+    15
    ],
    [
     "python",
     13
    ],
    [
+    "git",
+    11
+   ],
+   [
+    "docker",
+    11
+   ],
+   [
+    "incident",
+    6
+   ],
+   [
     "azure",
     6
    ],
    [
-    "github_actions",
-    5
-   ],
-   [
     "ansible",
-    4
+    3
    ],
    [
-    "incident",
-    4
+    "github_actions",
+    3
    ]
   ]
  },
  "dropped": {
-  "title not a target role": 5015,
-  "senior/lead title": 189,
-  "posted more than 30 days ago": 59,
-  "location outside Egypt / Gulf / Europe": 15,
-  "not enough infra keywords": 14,
-  "ad is not written in English": 9,
-  "remote but limited to another country": 8,
+  "title not a target role": 4907,
+  "senior/lead title": 176,
+  "posted more than 30 days ago": 61,
+  "location outside Egypt / Gulf / Europe": 14,
+  "not enough infra keywords": 9,
+  "remote but limited to another country": 9,
+  "ad is not written in English": 8,
   "duplicate": 3,
-  "requires German": 2,
-  "asks for 7+ years": 2,
-  "asks for 5+ years": 1
+  "requires French": 1,
+  "asks for 7+ years": 1,
+  "asks for 5+ years": 1,
+  "requires German": 1
  },
  "sources": [
   {
@@ -1080,13 +1049,6 @@
    "ats": "ashby:thndr"
   },
   {
-   "name": "remotive",
-   "kind": "board",
-   "ok": true,
-   "fetched": 20,
-   "kept": 0
-  },
-  {
    "name": "Swvl",
    "kind": "company",
    "ok": true,
@@ -1095,12 +1057,27 @@
    "ats": "workable:swvl"
   },
   {
+   "name": "remotive",
+   "kind": "board",
+   "ok": true,
+   "fetched": 18,
+   "kept": 0
+  },
+  {
    "name": "CEQUENS",
    "kind": "company",
    "ok": true,
    "fetched": 10,
    "kept": 0,
    "ats": "workable:cequens"
+  },
+  {
+   "name": "Lucidya",
+   "kind": "company",
+   "ok": true,
+   "fetched": 49,
+   "kept": 0,
+   "ats": "workable:lucidya"
   },
   {
    "name": "Careem",
@@ -1117,14 +1094,6 @@
    "fetched": 43,
    "kept": 0,
    "ats": "greenhouse:tamara"
-  },
-  {
-   "name": "Lucidya",
-   "kind": "company",
-   "ok": true,
-   "fetched": 49,
-   "kept": 0,
-   "ats": "workable:lucidya"
   },
   {
    "name": "Brimore",
@@ -1145,7 +1114,7 @@
    "name": "arbeitnow",
    "kind": "board",
    "ok": true,
-   "fetched": 2060,
+   "fetched": 1945,
    "kept": 0
   },
   {
@@ -1183,7 +1152,7 @@
    "name": "N26",
    "kind": "company",
    "ok": true,
-   "fetched": 16,
+   "fetched": 17,
    "kept": 0,
    "ats": "greenhouse:n26"
   },
@@ -1191,7 +1160,7 @@
    "name": "Adyen",
    "kind": "company",
    "ok": true,
-   "fetched": 191,
+   "fetched": 190,
    "kept": 0,
    "ats": "greenhouse:adyen"
   },
@@ -1204,19 +1173,19 @@
    "ats": "greenhouse:wolt"
   },
   {
-   "name": "HelloFresh",
-   "kind": "company",
-   "ok": true,
-   "fetched": 323,
-   "kept": 0,
-   "ats": "greenhouse:hellofresh"
-  },
-  {
    "name": "himalayas",
    "kind": "board",
    "ok": true,
-   "fetched": 109,
+   "fetched": 111,
    "kept": 0
+  },
+  {
+   "name": "HelloFresh",
+   "kind": "company",
+   "ok": true,
+   "fetched": 326,
+   "kept": 0,
+   "ats": "greenhouse:hellofresh"
   },
   {
    "name": "Spotify",
@@ -1230,7 +1199,7 @@
    "name": "GetYourGuide",
    "kind": "company",
    "ok": true,
-   "fetched": 76,
+   "fetched": 75,
    "kept": 0,
    "ats": "ashby:getyourguide"
   },
@@ -1238,9 +1207,17 @@
    "name": "Celonis",
    "kind": "company",
    "ok": true,
-   "fetched": 247,
+   "fetched": 238,
    "kept": 0,
    "ats": "greenhouse:celonis"
+  },
+  {
+   "name": "Personio",
+   "kind": "company",
+   "ok": true,
+   "fetched": 1,
+   "kept": 0,
+   "ats": "recruitee:personio"
   },
   {
    "name": "Delivery Hero",
@@ -1254,17 +1231,9 @@
    "name": "SumUp",
    "kind": "company",
    "ok": true,
-   "fetched": 310,
+   "fetched": 308,
    "kept": 0,
    "ats": "greenhouse:sumup"
-  },
-  {
-   "name": "Personio",
-   "kind": "company",
-   "ok": true,
-   "fetched": 1,
-   "kept": 0,
-   "ats": "recruitee:personio"
   },
   {
    "name": "Mollie",
@@ -1286,7 +1255,7 @@
    "name": "Grafana Labs",
    "kind": "company",
    "ok": true,
-   "fetched": 92,
+   "fetched": 93,
    "kept": 0,
    "ats": "greenhouse:grafanalabs"
   },
@@ -1294,7 +1263,7 @@
    "name": "GitLab",
    "kind": "company",
    "ok": true,
-   "fetched": 244,
+   "fetched": 243,
    "kept": 0,
    "ats": "greenhouse:gitlab"
   },
@@ -1302,7 +1271,7 @@
    "name": "Elastic",
    "kind": "company",
    "ok": true,
-   "fetched": 297,
+   "fetched": 294,
    "kept": 0,
    "ats": "greenhouse:elastic"
   },
@@ -1347,14 +1316,6 @@
    "error": "not found (no public job board found for slugs ['anghami'])"
   },
   {
-   "name": "Trade Republic",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['traderepublic'])"
-  },
-  {
    "name": "Bayzat",
    "kind": "company",
    "ok": false,
@@ -1363,12 +1324,12 @@
    "error": "not found (no public job board found for slugs ['bayzat'])"
   },
   {
-   "name": "Deriv",
+   "name": "Trade Republic",
    "kind": "company",
    "ok": false,
    "fetched": 0,
    "kept": 0,
-   "error": "not found (no public job board found for slugs ['deriv'])"
+   "error": "not found (no public job board found for slugs ['traderepublic'])"
   },
   {
    "name": "workable",
@@ -1377,6 +1338,22 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jobs.workable.com/api/v1/jobs?query=systems+engineer&location=Egypt"
+  },
+  {
+   "name": "Noon",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['noon', 'nooncom'])"
+  },
+  {
+   "name": "Deriv",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['deriv'])"
   },
   {
    "name": "Klarna",
@@ -1401,14 +1378,6 @@
    "fetched": 0,
    "kept": 0,
    "error": "not found (no public job board found for slugs ['deel'])"
-  },
-  {
-   "name": "Noon",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['noon', 'nooncom'])"
   },
   {
    "name": "Bolt",

@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T12:29+00:00",
- "today": "2027-01-01",
+ "generated_at": "2027-01-02T11:15+00:00",
+ "today": "2027-01-02",
  "demo": false,
  "first_run": false,
  "profile": {
@@ -93,54 +93,163 @@
  },
  "jobs": [
   {
-   "id": "7c8daa2b5089",
-   "title": "Software Engineer, Knowledge Engine  – Data Infrastructure",
-   "company": "Exa",
-   "location": "Zurich",
+   "id": "fcc460de186d",
+   "title": "Site Reliability Engineer",
+   "company": "Mistral.ai",
+   "location": "Paris",
    "region": "europe",
    "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.ch/jobs/companies/exa/software-engineer-knowledge-engine-data-infrastructure-zurich-69746",
+   "role": "devops",
+   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/site-reliability-engineer-paris-282845",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-31",
-   "score": 73,
+   "posted_at": "2027-01-02",
+   "score": 65,
    "matched": [
-    "ha_clustering"
+    "bash",
+    "linux",
+    "prometheus",
+    "grafana",
+    "haproxy",
+    "networking"
    ],
    "partial": [
+    "kubernetes",
+    "terraform",
     "python",
-    "storage"
+    "incident"
    ],
-   "missing": [],
-   "years": null,
-   "visa": "unknown",
+   "missing": [
+    "argocd",
+    "golang",
+    "postgresql"
+   ],
+   "years": 3,
+   "visa": "yes",
    "langs_nice": [],
-   "first_seen": "2027-01-01",
+   "first_seen": "2027-01-02",
    "is_new": true
   },
   {
-   "id": "e9363cf163bb",
-   "title": "GTM System Engineer",
-   "company": "Nivoda",
-   "location": "United Kingdom",
+   "id": "4c78380884b8",
+   "title": "Platform Engineer",
+   "company": "Faculty",
+   "location": "London",
    "region": "europe",
    "remote": false,
-   "role": "sysadmin",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/gtm-system-engineer-united-kingdom-30812",
-   "source": "Arbeitnow",
-   "posted_at": "2027-01-01",
-   "score": 60,
-   "matched": [],
-   "partial": [
-    "cicd",
-    "git",
-    "python"
+   "role": "devops",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/platform-engineer-london-59809",
+   "source": "Arbeitnow UK",
+   "posted_at": "2026-12-30",
+   "score": 62,
+   "matched": [
+    "aws",
+    "networking"
    ],
-   "missing": [],
+   "partial": [
+    "azure",
+    "docker",
+    "kubernetes",
+    "terraform",
+    "cicd"
+   ],
+   "missing": [
+    "argocd"
+   ],
    "years": null,
    "visa": "unknown",
    "langs_nice": [],
-   "first_seen": "2027-01-01",
+   "first_seen": "2027-01-02",
+   "is_new": true
+  },
+  {
+   "id": "2845f7d76512",
+   "title": "Infrastructure Solution Architect, Amsterdam",
+   "company": "Mistral.ai",
+   "location": "Amsterdam",
+   "region": "europe",
+   "remote": false,
+   "role": "infra",
+   "url": "https://www.arbeitnow.nl/jobs/companies/mistralai/infrastructure-solution-architect-amsterdam-253583",
+   "source": "Arbeitnow",
+   "posted_at": "2027-01-02",
+   "score": 57,
+   "matched": [
+    "aws"
+   ],
+   "partial": [
+    "azure",
+    "docker",
+    "kubernetes",
+    "cicd",
+    "python"
+   ],
+   "missing": [
+    "gcp"
+   ],
+   "years": null,
+   "visa": "yes",
+   "langs_nice": [],
+   "first_seen": "2027-01-02",
+   "is_new": true
+  },
+  {
+   "id": "d58c8bb7db64",
+   "title": "Data Platform Engineer",
+   "company": "Fanduel",
+   "location": "Edinburgh",
+   "region": "europe",
+   "remote": false,
+   "role": "devops",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/fanduel/data-platform-engineer-edinburgh-284055",
+   "source": "Arbeitnow",
+   "posted_at": "2027-01-01",
+   "score": 44,
+   "matched": [
+    "aws"
+   ],
+   "partial": [
+    "azure",
+    "python"
+   ],
+   "missing": [
+    "gcp",
+    "kafka"
+   ],
+   "years": 3,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2027-01-02",
+   "is_new": true
+  },
+  {
+   "id": "bfe272c328d4",
+   "title": "DevOps, Core Platform",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Paris",
+   "region": "europe",
+   "remote": false,
+   "role": "devops",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/devops-core-platform-paris-97035",
+   "source": "Arbeitnow",
+   "posted_at": "2027-01-02",
+   "score": 30,
+   "matched": [],
+   "partial": [
+    "kubernetes",
+    "cicd",
+    "python",
+    "storage"
+   ],
+   "missing": [
+    "openshift",
+    "helm",
+    "argocd",
+    "golang"
+   ],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2027-01-02",
    "is_new": true
   },
   {
@@ -193,6 +302,32 @@
    "visa": null,
    "langs_nice": [],
    "first_seen": "2026-11-10",
+   "is_new": false
+  },
+  {
+   "id": "7c8daa2b5089",
+   "title": "Software Engineer, Knowledge Engine  – Data Infrastructure",
+   "company": "Exa",
+   "location": "Zurich",
+   "region": "europe",
+   "remote": false,
+   "role": "infra",
+   "url": "https://www.arbeitnow.ch/jobs/companies/exa/software-engineer-knowledge-engine-data-infrastructure-zurich-69746",
+   "source": "Arbeitnow",
+   "posted_at": "2026-12-31",
+   "score": 73,
+   "matched": [
+    "ha_clustering"
+   ],
+   "partial": [
+    "python",
+    "storage"
+   ],
+   "missing": [],
+   "years": null,
+   "visa": "unknown",
+   "langs_nice": [],
+   "first_seen": "2027-01-01",
    "is_new": false
   },
   {
@@ -335,41 +470,6 @@
    "is_new": false
   },
   {
-   "id": "9283f128f10c",
-   "title": "IT Operations Engineer (m/f/d)",
-   "company": "Stealthrocketrystartup",
-   "location": "Germany",
-   "region": "europe",
-   "remote": false,
-   "role": "infra",
-   "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/it-operations-engineer-germany-90993",
-   "source": "Arbeitnow",
-   "posted_at": "2026-12-27",
-   "score": 64,
-   "matched": [
-    "linux",
-    "proxmox",
-    "virtualization",
-    "backup_dr"
-   ],
-   "partial": [
-    "docker",
-    "kubernetes",
-    "terraform",
-    "ansible",
-    "incident"
-   ],
-   "missing": [
-    "active_directory",
-    "m365"
-   ],
-   "years": null,
-   "visa": "yes",
-   "langs_nice": [],
-   "first_seen": "2026-12-28",
-   "is_new": false
-  },
-  {
    "id": "4f11fbf7a803",
    "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
    "company": "Canonical",
@@ -436,35 +536,28 @@
    "is_new": false
   },
   {
-   "id": "f063c9eefa4c",
-   "title": "Platform Engineer",
-   "company": "Faculty",
-   "location": "London",
+   "id": "e9363cf163bb",
+   "title": "GTM System Engineer",
+   "company": "Nivoda",
+   "location": "United Kingdom",
    "region": "europe",
    "remote": false,
-   "role": "devops",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/platform-engineer-london-59809",
+   "role": "sysadmin",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/gtm-system-engineer-united-kingdom-30812",
    "source": "Arbeitnow",
-   "posted_at": "2026-12-30",
-   "score": 62,
-   "matched": [
-    "aws",
-    "networking"
-   ],
+   "posted_at": "2027-01-01",
+   "score": 60,
+   "matched": [],
    "partial": [
-    "azure",
-    "docker",
-    "kubernetes",
-    "terraform",
-    "cicd"
+    "cicd",
+    "git",
+    "python"
    ],
-   "missing": [
-    "argocd"
-   ],
+   "missing": [],
    "years": null,
    "visa": "unknown",
    "langs_nice": [],
-   "first_seen": "2026-12-31",
+   "first_seen": "2027-01-01",
    "is_new": false
   },
   {
@@ -817,27 +910,31 @@
  "gaps": {
   "missing": [
    [
-    "gcp",
-    6
-   ],
-   [
     "argocd",
-    6
+    8
    ],
    [
     "golang",
-    6
+    8
+   ],
+   [
+    "gcp",
+    8
+   ],
+   [
+    "helm",
+    4
+   ],
+   [
+    "kafka",
+    4
    ],
    [
     "elk",
     4
    ],
    [
-    "kafka",
-    3
-   ],
-   [
-    "helm",
+    "postgresql",
     3
    ],
    [
@@ -849,10 +946,6 @@
     2
    ],
    [
-    "postgresql",
-    2
-   ],
-   [
     "powershell",
     2
    ],
@@ -861,11 +954,7 @@
     2
    ],
    [
-    "active_directory",
-    1
-   ],
-   [
-    "m365",
+    "openshift",
     1
    ],
    [
@@ -875,16 +964,16 @@
   ],
   "partial": [
    [
-    "cicd",
-    16
+    "python",
+    18
    ],
    [
-    "python",
-    14
+    "cicd",
+    18
    ],
    [
     "kubernetes",
-    14
+    16
    ],
    [
     "terraform",
@@ -900,32 +989,33 @@
    ],
    [
     "azure",
-    5
+    7
    ],
    [
     "incident",
     4
    ],
    [
-    "ansible",
+    "storage",
     3
    ],
    [
-    "storage",
+    "ansible",
     2
    ]
   ]
  },
  "dropped": {
-  "title not a target role": 4899,
-  "senior/lead title": 166,
+  "title not a target role": 4867,
+  "senior/lead title": 152,
   "posted more than 30 days ago": 64,
-  "location outside Egypt / Gulf / Europe": 13,
+  "location outside Egypt / Gulf / Europe": 15,
   "remote but limited to another country": 9,
-  "ad is not written in English": 9,
-  "not enough infra keywords": 6,
+  "ad is not written in English": 6,
   "requires German": 3,
   "duplicate": 3,
+  "not enough infra keywords": 2,
+  "no visa sponsorship": 2,
   "requires French": 2,
   "asks for 5+ years": 2
  },
@@ -994,13 +1084,6 @@
    "ats": "greenhouse:careem"
   },
   {
-   "name": "remoteok",
-   "kind": "board",
-   "ok": true,
-   "fetched": 100,
-   "kept": 0
-  },
-  {
    "name": "Tamara",
    "kind": "company",
    "ok": true,
@@ -1017,10 +1100,17 @@
    "ats": "smartrecruiters:brimore"
   },
   {
+   "name": "remoteok",
+   "kind": "board",
+   "ok": true,
+   "fetched": 100,
+   "kept": 0
+  },
+  {
    "name": "arbeitnow",
    "kind": "board",
    "ok": true,
-   "fetched": 1930,
+   "fetched": 1890,
    "kept": 0
   },
   {
@@ -1055,17 +1145,10 @@
    "kept": 0
   },
   {
-   "name": "himalayas",
-   "kind": "board",
-   "ok": true,
-   "fetched": 112,
-   "kept": 0
-  },
-  {
    "name": "N26",
    "kind": "company",
    "ok": true,
-   "fetched": 17,
+   "fetched": 19,
    "kept": 0,
    "ats": "greenhouse:n26"
   },
@@ -1073,7 +1156,7 @@
    "name": "Adyen",
    "kind": "company",
    "ok": true,
-   "fetched": 190,
+   "fetched": 191,
    "kept": 0,
    "ats": "greenhouse:adyen"
   },
@@ -1086,6 +1169,13 @@
    "ats": "greenhouse:wolt"
   },
   {
+   "name": "himalayas",
+   "kind": "board",
+   "ok": true,
+   "fetched": 111,
+   "kept": 0
+  },
+  {
    "name": "HelloFresh",
    "kind": "company",
    "ok": true,
@@ -1094,12 +1184,12 @@
    "ats": "greenhouse:hellofresh"
   },
   {
-   "name": "Spotify",
+   "name": "Delivery Hero",
    "kind": "company",
    "ok": true,
-   "fetched": 0,
+   "fetched": 1,
    "kept": 0,
-   "ats": "lever:spotify"
+   "ats": "smartrecruiters:DeliveryHero"
   },
   {
    "name": "GetYourGuide",
@@ -1118,12 +1208,20 @@
    "ats": "greenhouse:celonis"
   },
   {
-   "name": "Delivery Hero",
+   "name": "Spotify",
    "kind": "company",
    "ok": true,
-   "fetched": 1,
+   "fetched": 0,
    "kept": 0,
-   "ats": "smartrecruiters:DeliveryHero"
+   "ats": "lever:spotify"
+  },
+  {
+   "name": "SumUp",
+   "kind": "company",
+   "ok": true,
+   "fetched": 307,
+   "kept": 0,
+   "ats": "greenhouse:sumup"
   },
   {
    "name": "Personio",
@@ -1132,14 +1230,6 @@
    "fetched": 1,
    "kept": 0,
    "ats": "recruitee:personio"
-  },
-  {
-   "name": "SumUp",
-   "kind": "company",
-   "ok": true,
-   "fetched": 308,
-   "kept": 0,
-   "ats": "greenhouse:sumup"
   },
   {
    "name": "Mollie",
@@ -1153,7 +1243,7 @@
    "name": "Contentful",
    "kind": "company",
    "ok": true,
-   "fetched": 12,
+   "fetched": 7,
    "kept": 0,
    "ats": "greenhouse:contentful"
   },
@@ -1169,7 +1259,7 @@
    "name": "GitLab",
    "kind": "company",
    "ok": true,
-   "fetched": 242,
+   "fetched": 240,
    "kept": 0,
    "ats": "greenhouse:gitlab"
   },
@@ -1206,20 +1296,20 @@
    "error": "not found (no public job board found for slugs ['tabby'])"
   },
   {
-   "name": "Anghami",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['anghami'])"
-  },
-  {
    "name": "Property Finder",
    "kind": "company",
    "ok": false,
    "fetched": 0,
    "kept": 0,
    "error": "not found (no public job board found for slugs ['propertyfinder'])"
+  },
+  {
+   "name": "Anghami",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['anghami'])"
   },
   {
    "name": "Bayzat",
@@ -1238,20 +1328,20 @@
    "error": "not found (no public job board found for slugs ['traderepublic'])"
   },
   {
-   "name": "Noon",
-   "kind": "company",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "not found (no public job board found for slugs ['noon', 'nooncom'])"
-  },
-  {
    "name": "workable",
    "kind": "board",
    "ok": false,
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jobs.workable.com/api/v1/jobs?query=systems+engineer&location=Egypt"
+  },
+  {
+   "name": "Deriv",
+   "kind": "company",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "not found (no public job board found for slugs ['deriv'])"
   },
   {
    "name": "Klarna",
@@ -1262,12 +1352,12 @@
    "error": "not found (no public job board found for slugs ['klarna'])"
   },
   {
-   "name": "Deel",
+   "name": "Noon",
    "kind": "company",
    "ok": false,
    "fetched": 0,
    "kept": 0,
-   "error": "not found (no public job board found for slugs ['deel'])"
+   "error": "not found (no public job board found for slugs ['noon', 'nooncom'])"
   },
   {
    "name": "Taxfix",
@@ -1278,12 +1368,12 @@
    "error": "not found (no public job board found for slugs ['taxfix'])"
   },
   {
-   "name": "Deriv",
+   "name": "Deel",
    "kind": "company",
    "ok": false,
    "fetched": 0,
    "kept": 0,
-   "error": "not found (no public job board found for slugs ['deriv'])"
+   "error": "not found (no public job board found for slugs ['deel'])"
   },
   {
    "name": "Bolt",
